@@ -363,10 +363,10 @@ class GameTests(unittest.TestCase):
             seen.add(state['last_travel_result']['coins'])
         self.assertEqual(seen, {5, 10, 15, 20})
 
-    def test_travel_timer_15_seconds(self):
+    def test_travel_timer_10_seconds(self):
         state = self.start()
-        self.assertEqual(state['remaining'], 15)
-        self.clock += timedelta(seconds=14)
+        self.assertEqual(state['remaining'], 10)
+        self.clock += timedelta(seconds=9)
         self.assertIsNotNone(self.state()['travel'])
         self.clock += timedelta(seconds=1)
         self.assertIsNone(self.state()['travel'])
@@ -601,8 +601,8 @@ class GameTests(unittest.TestCase):
         self.write(self.seed)
         state = self.state()
         self.assertEqual(state['travel']['cat_id'], 'orange')
-        self.assertEqual(state['travel']['duration'], 15)
-        self.assertEqual(state['remaining'], 15)
+        self.assertEqual(state['travel']['duration'], 10)
+        self.assertEqual(state['remaining'], 10)
         self.assertEqual(self.finish()['last_travel_result']['place'], '月光森林')
 
     def test_real_legacy_save_copy_preserves_every_progress_field(self):
@@ -850,6 +850,29 @@ print(json.dumps(response.json))
         feed = next(task for task in reset['daily_tasks']['items'] if task['id'] == 'feed')
         self.assertEqual(feed['progress'], 0)
         self.assertFalse(feed['claimed'])
+
+    def test_wand_daily_task_progress_and_claim_at_level_one(self):
+        self.seed['cat_profiles'] = {'orange': {'growth': 0, 'level': 1, 'intimacy': 0}}
+        self.write(self.seed)
+
+        task = next(item for item in self.state()['daily_tasks']['items'] if item['id'] == 'wand')
+        self.assertEqual(task['progress'], 0)
+        self.assertNotIn('locked', task)
+
+        for expected_progress in (1, 2):
+            self.clock += timedelta(seconds=5)
+            result = self.post('/api/cats/interact', cat_id='orange', mode='wand')
+            self.assertEqual(result.status_code, 200)
+            task = next(item for item in result.json['daily_tasks']['items'] if item['id'] == 'wand')
+            self.assertEqual(task['progress'], expected_progress)
+
+        coins_before = result.json['coins']
+        claim = self.post('/api/tasks/claim', task_id='wand')
+        self.assertEqual(claim.status_code, 200)
+        self.assertEqual(claim.json['coins'], coins_before + 10)
+        task = next(item for item in claim.json['daily_tasks']['items'] if item['id'] == 'wand')
+        self.assertTrue(task['claimed'])
+        self.assertEqual(self.post('/api/tasks/claim', task_id='wand').status_code, 400)
 
     def test_migration_is_idempotent_and_preserves_new_fields(self):
         data = self.seed

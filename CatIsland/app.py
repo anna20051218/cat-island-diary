@@ -13,7 +13,7 @@ from save_storage import save_lock, atomic_save
 
 app = Flask(__name__)
 SAVE_FILE = Path(__file__).with_name('save_data.json')
-TRAVEL_SECONDS = 15
+TRAVEL_SECONDS = 10
 TAIWAN = timezone(timedelta(hours=8))
 SCHEMA_VERSION = 4
 
@@ -359,14 +359,11 @@ def public_daily_tasks(data):
     tasks = data['daily_tasks']
     progress = tasks.setdefault('progress', {})
     claimed = tasks.setdefault('claimed', {})
-    has_level_5 = any(cat_id in data['collection'] and
-                      data['cat_profiles'].get(cat_id, {}).get('level', 1) >= 3
-                      for cat_id in data['collection'])
     definitions = [
         {'id': 'pet', 'name': '溫柔陪伴', 'target': 3, 'reward': 5, 'description': '成功撫摸貓咪 3 次'},
         {'id': 'feed', 'name': '美味時光', 'target': 1, 'reward': 5, 'description': '成功餵食 1 次'},
         {'id': 'garden', 'name': '花園探險', 'target': 2, 'reward': 5, 'description': '成功散步撿幣 2 次'},
-        {'id': 'wand', 'name': '一起去玩', 'target': 2, 'reward': 10, 'description': '成功逗貓棒互動 2 次', 'locked': not has_level_5},
+        {'id': 'wand', 'name': '一起去玩', 'target': 2, 'reward': 10, 'description': '成功逗貓棒互動 2 次'},
     ]
     return {
         'date': tasks['date'],
@@ -875,11 +872,6 @@ def claim_daily_task(data):
     definitions = {'pet': (3, 5), 'feed': (1, 5), 'garden': (2, 5), 'wand': (2, 10)}
     if task_id not in definitions:
         return jsonify({'error': '找不到這個每日小目標。'}), 400
-    if task_id == 'wand':
-        has_level_5 = any(cat_id in data['collection'] and data['cat_profiles'][cat_id]['level'] >= 3
-                          for cat_id in data['collection'])
-        if not has_level_5:
-            return jsonify({'error': '尚未擁有 Lv.3 以上的貓咪。'}), 400
     target, reward = definitions[task_id]
     progress = int(tasks.setdefault('progress', {}).get(task_id, 0))
     claimed = tasks.setdefault('claimed', {})

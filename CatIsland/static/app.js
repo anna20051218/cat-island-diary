@@ -16,6 +16,10 @@ let stampDate = null;
 let requestQueue = Promise.resolve();
 let selectedScene = 'living_room';
 let interactionMode = 'normal';
+let touchDragState = null;
+let touchDragIcon = null;
+let suppressModeClick = false;
+let suppressModeClickTimer = null;
 let movementFrame = null;
 let movementVisible = true;
 let lastMovementFrameTime = 0;
@@ -154,11 +158,11 @@ function renderDailyTasks(tasks) {
   };
   $('daily-task-grid').innerHTML = tasks.items.map(task => {
     const done = task.progress >= task.target;
-    const label = task.locked ? '需 Lv.3 以上貓咪解鎖' : task.claimed ? '已領取' : done ? '領取獎勵' : `進度 ${task.progress} / ${task.target}`;
+    const label = task.claimed ? '已領取' : done ? '領取獎勵' : `進度 ${task.progress} / ${task.target}`;
     const illustration = illustrations[task.id];
-    return `<article class="daily-task-card daily-task ${task.locked ? 'locked' : ''}" data-task="${task.id}">
+    return `<article class="daily-task-card daily-task" data-task="${task.id}">
       <div class="task-info-left"><h3>${task.name}</h3><p>${task.description}</p><p>獎勵：${task.reward} 金幣</p>
-        <button class="small-btn" type="button" data-task-claim="${task.id}" ${task.locked || task.claimed || !done ? 'disabled' : ''}>${label}</button>
+        <button class="small-btn" type="button" data-task-claim="${task.id}" ${task.claimed || !done ? 'disabled' : ''}>${label}</button>
       </div>${illustration ? `<img src="${illustration.src}" class="task-illustration" alt="${illustration.alt}">` : ''}</article>`;
   }).join('');
 }
@@ -198,8 +202,10 @@ function setupScene(state) {
 function setupAudioControls() {
   const music = $('music-toggle');
   const sound = $('sound-toggle');
-  music.textContent = `音樂 ${musicEnabled ? '開' : '關'}`;
-  sound.textContent = `音效 ${soundEnabled ? '開' : '關'}`;
+  music.textContent = '聲音';
+  sound.textContent = '音效';
+  music.setAttribute('aria-label', `背景音樂${musicEnabled ? '開啟' : '關閉'}`);
+  sound.setAttribute('aria-label', `音效${soundEnabled ? '開啟' : '關閉'}`);
   music.setAttribute('aria-pressed', String(musicEnabled));
   sound.setAttribute('aria-pressed', String(soundEnabled));
 }
@@ -407,10 +413,11 @@ function renderCheckin(state) {
   $('checkin-grid').innerHTML = ['一', '二', '三', '四', '五', '六', '日'].map((label, i) => {
     const day = new Date(start.getTime() + i * 86400000).toISOString().slice(0, 10);
     const checked = week.dates.includes(day);
-    return `<div class="checkin-day ${day === week.today ? 'is-today' : ''}" data-date="${day}">
-      <b>週${label}</b><small>${day.slice(5).replace('-', '/')}</small>
+    const isToday = day === week.today;
+    return `<div class="checkin-day ${isToday ? 'is-today' : ''}" data-date="${day}">
+      <b>週${label}</b><span class="checkin-day-marker ${isToday ? 'is-today' : ''}" ${isToday ? '' : 'aria-hidden="true"'}>${isToday ? '今天' : ''}</span>
       <div class="stamp-slot ${checked ? 'is-stamped' : ''} ${day === stampDate ? 'stamp-in' : ''}" aria-label="${day} ${checked ? '已簽到' : '尚未簽到'}">${checked ? PAW_STAMP : ''}</div>
-      <span>${checked ? '已簽到' : day === week.today ? '今天' : day < week.today ? '留白的一天' : '等你來'}</span></div>`;
+      <small class="checkin-date">${day.slice(5).replace('-', '/')}</small></div>`;
   }).join('');
   stampDate = null;
   $('checkin-today').textContent = week.checked_today ? '今日已簽到，明天見' : '蓋下今天的貓掌印章';
@@ -546,7 +553,7 @@ function setActivePanel(panelName) {
     panel.setAttribute('aria-hidden', String(!active));
   });
   document.querySelectorAll('.menu-button').forEach(button => {
-    const active = button.dataset.panel === (panelName || 'home');
+    const active = Boolean(panelName) && button.dataset.panel === panelName;
     button.classList.toggle('is-active', active);
     button.setAttribute('aria-pressed', String(active));
   });
@@ -571,12 +578,12 @@ function renderTravel(state) {
   if (state.travel) {
     button.disabled = true;
     button.textContent = '貓咪旅行中…';
-    status.textContent = `${state.travel.cat_name || '貓咪'}正在前往 ${state.travel.place}，還需要 ${state.remaining} 秒。`;
+    status.textContent = `旅行剩餘 ${state.remaining} 秒`;
     document.querySelectorAll('input[name="bait"]').forEach(input => input.disabled = true);
   } else {
     button.disabled = collectedCats.length === 0;
     button.textContent = '讓貓咪出發 →';
-    status.textContent = '準備好就可以出發囉！';
+    status.textContent = '旅行時間為 10 秒';
     document.querySelectorAll('input[name="bait"]').forEach(input => input.disabled = false);
   }
   if (countdownTimer) clearInterval(countdownTimer);
@@ -589,7 +596,7 @@ function renderTravel(state) {
           showToast(updated.travel_result.message);
         }
       } catch (error) { showToast(error.message); }
-    }, 3000);
+    }, 1000);
   }
 }
 
@@ -633,14 +640,45 @@ function setCatPose(actor, pose) {
   }
 }
 
-function sceneMovementBounds(scene) {
-  return scene === 'garden'
-    ? {minX: 6, maxX: 50, minBottom: 5, maxBottom: 18}
-    : {minX: 12, maxX: 88, minBottom: 4, maxBottom: 13};
+function sceneMovementBounds(scene, stage) {
+  const isMobile = window.matchMedia('(max-width: 768px)').matches;
+  const actorWidth = Math.min(isMobile ? 260 : 300,
+    Math.max(180, stage.width * (isMobile ? .46 : .22)));
+  const horizontalMargin = Math.min(stage.width / 2, actorWidth / 2 + 8) / stage.width * 100;
+  const controlRects = isMobile
+    ? []
+    : Array.from(document.querySelectorAll('.audio-controls, .scene-toolbar, .interaction-toolbar'))
+      .map(control => control.getBoundingClientRect())
+      .filter(rect => rect.width > 0 && rect.height > 0);
+  const minBottomPixels = isMobile
+    ? Math.max(14, stage.bottom - document.querySelector('.interaction-toolbar').getBoundingClientRect().top + 14)
+    : controlRects.length
+      ? Math.max(14, stage.bottom - Math.min(...controlRects.map(rect => rect.top)) + 12)
+      : 14;
+  const minBottom = minBottomPixels / stage.height * 100;
+  const baseBounds = scene === 'garden'
+    ? {minX: 6, maxX: 50, maxBottom: 18}
+    : {minX: 12, maxX: 88, maxBottom: 13};
+  return {
+    minX: Math.max(baseBounds.minX, horizontalMargin),
+    maxX: Math.min(baseBounds.maxX, 100 - horizontalMargin),
+    minBottom,
+    maxBottom: Math.max(baseBounds.maxBottom, minBottom),
+  };
 }
 
-function createCatMotion(cat, now, occupied) {
-  const bounds = sceneMovementBounds(cat.scene);
+function constrainCatMotion(motion, cat, stage) {
+  const bounds = sceneMovementBounds(cat.scene, stage);
+  motion.x = Math.min(bounds.maxX, Math.max(bounds.minX, motion.x));
+  motion.bottom = Math.min(bounds.maxBottom, Math.max(bounds.minBottom, motion.bottom));
+  if (motion.targetX !== null) {
+    motion.targetX = Math.min(bounds.maxX, Math.max(bounds.minX, motion.targetX));
+    motion.targetBottom = Math.min(bounds.maxBottom, Math.max(bounds.minBottom, motion.targetBottom));
+  }
+}
+
+function createCatMotion(cat, now, occupied, stage) {
+  const bounds = sceneMovementBounds(cat.scene, stage);
   let x = bounds.minX + Math.random() * (bounds.maxX - bounds.minX);
   let bottom = bounds.minBottom + Math.random() * (bounds.maxBottom - bounds.minBottom);
   for (let attempt = 0; attempt < 30 && occupied.some(point =>
@@ -657,7 +695,7 @@ function createCatMotion(cat, now, occupied) {
   };
 }
 
-function ensureCatMotion(cat, now, occupiedByScene) {
+function ensureCatMotion(cat, now, occupiedByScene, stage) {
   const occupied = occupiedByScene.get(cat.scene) || [];
   occupiedByScene.set(cat.scene, occupied);
   let motion = catMotionStates.get(cat.id);
@@ -666,14 +704,14 @@ function ensureCatMotion(cat, now, occupiedByScene) {
     return motion;
   }
   if (!motion || motion.scene !== cat.scene) {
-    motion = createCatMotion(cat, now, occupied);
+    motion = createCatMotion(cat, now, occupied, stage);
     catMotionStates.set(cat.id, motion);
   }
   return motion;
 }
 
 function beginCatWalk(cat, motion, now, stage) {
-  const bounds = sceneMovementBounds(cat.scene);
+  const bounds = sceneMovementBounds(cat.scene, stage);
   const otherCats = Array.from(catMotionStates.entries())
     .filter(([id, other]) => id !== cat.id && other.scene === cat.scene);
   let target = null;
@@ -727,10 +765,12 @@ function syncCatActor(cat, motion, actor) {
 
 function updateCatMotion(now, delta) {
   const stage = $('cat-stage').getBoundingClientRect();
+  if (!stage.width || !stage.height) return;
   for (const cat of currentState.collection) {
     if (!cat.collected) continue;
     const motion = catMotionStates.get(cat.id);
     if (!motion) continue;
+    constrainCatMotion(motion, cat, stage);
     if (motion.pose === 'idle' && now >= motion.nextActionAt) {
       beginCatWalk(cat, motion, now, stage);
     }
@@ -791,13 +831,15 @@ function stopMovementLoop() {
 
 function renderCats(state) {
   const stage = $('cat-stage');
+  const stageRect = stage.getBoundingClientRect();
   const visibleCats = state.collection
     .filter(cat => cat.collected && cat.scene === selectedScene)
     .filter(cat => !state.travel || state.travel.cat_id !== cat.id);
   const visibleIds = new Set(visibleCats.map(cat => cat.id));
   const occupiedByScene = new Map();
   state.collection.filter(cat => cat.collected).forEach(cat => {
-    ensureCatMotion(cat, performance.now(), occupiedByScene);
+    const motion = ensureCatMotion(cat, performance.now(), occupiedByScene, stageRect);
+    constrainCatMotion(motion, cat, stageRect);
   });
   stage.dataset.count = String(visibleCats.length);
 
@@ -888,6 +930,12 @@ function reactToInteraction(catId, mode, result) {
   else showToast(`${mode === 'pet' ? '撫摸' : '逗貓棒'}成功：金幣 +${result.coins}、成長 +${result.growth}、${intimacyMessage}`);
 }
 
+async function interactWithCat(catId, mode) {
+  const state = await api('/api/cats/interact', {cat_id: catId, mode});
+  render(state);
+  reactToInteraction(catId, mode, state.interaction_result);
+}
+
 function reactToFeed(catId) {
   const actor = catActors.get(catId);
   if (actor) {
@@ -921,7 +969,7 @@ async function refresh() {
 
 document.querySelectorAll('.menu-button').forEach(button => {
   button.addEventListener('click', () => {
-    setActivePanel(button.dataset.panel === 'home' ? null : button.dataset.panel);
+    setActivePanel(button.dataset.panel);
   });
 });
 
@@ -1112,11 +1160,96 @@ document.querySelectorAll('[data-scene]').forEach(button => button.addEventListe
   renderCats(currentState);
 }));
 
-document.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', () => {
+document.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', event => {
+  if (suppressModeClick) {
+    suppressModeClick = false;
+    clearTimeout(suppressModeClickTimer);
+    suppressModeClickTimer = null;
+    event.preventDefault();
+    return;
+  }
   closeCatMovePopover();
   interactionMode = interactionMode === button.dataset.mode ? 'normal' : button.dataset.mode;
   updateModeCursor();
 }));
+
+function endTouchDrag(pointerId) {
+  if (!touchDragState || (pointerId !== undefined && touchDragState.pointerId !== pointerId)) return;
+  const wasDragging = touchDragState.dragging;
+  touchDragState = null;
+  touchDragIcon?.remove();
+  touchDragIcon = null;
+  if (wasDragging) {
+    suppressModeClick = true;
+    clearTimeout(suppressModeClickTimer);
+    suppressModeClickTimer = setTimeout(() => {
+      suppressModeClick = false;
+      suppressModeClickTimer = null;
+    }, 500);
+  }
+}
+
+function updateTouchDragTarget(state, x, y) {
+  const actor = document.elementFromPoint(x, y)?.closest('.cat-actor');
+  const catId = actor?.dataset.catId;
+  if (!catId || state.interactedCats.has(catId)) {
+    state.contact = null;
+    return;
+  }
+  if (!state.contact || state.contact.catId !== catId) {
+    state.contact = {catId, lastX: x, minX: x, maxX: x, direction: 0, directionChanges: 0};
+    return;
+  }
+
+  const contact = state.contact;
+  const delta = x - contact.lastX;
+  const direction = Math.abs(delta) >= 4 ? Math.sign(delta) : 0;
+  if (direction) {
+    if (contact.direction && direction !== contact.direction) contact.directionChanges += 1;
+    contact.direction = direction;
+  }
+  contact.minX = Math.min(contact.minX, x);
+  contact.maxX = Math.max(contact.maxX, x);
+  contact.lastX = x;
+
+  if (contact.directionChanges && contact.maxX - contact.minX >= 24) {
+    state.interactedCats.add(catId);
+    runAction(() => interactWithCat(catId, state.mode));
+  }
+}
+
+const interactionToolbar = document.querySelector('.interaction-toolbar');
+interactionToolbar.addEventListener('pointerdown', event => {
+  const button = event.target.closest('button[data-mode]');
+  if (!button || event.button !== 0 || !matchMedia('(max-width: 768px)').matches) return;
+  touchDragState = {
+    button, pointerId: event.pointerId, mode: button.dataset.mode,
+    startX: event.clientX, startY: event.clientY, dragging: false,
+    contact: null, interactedCats: new Set(),
+  };
+  button.setPointerCapture(event.pointerId);
+});
+document.addEventListener('pointermove', event => {
+  const state = touchDragState;
+  if (!state || event.pointerId !== state.pointerId) return;
+  if (!state.dragging && Math.hypot(event.clientX - state.startX, event.clientY - state.startY) >= 8) {
+    state.dragging = true;
+    suppressModeClick = true;
+    touchDragIcon = document.createElement('img');
+    touchDragIcon.className = 'touch-drag-tool';
+    touchDragIcon.src = `/static/assets/ui/cursors/${state.mode === 'pet' ? 'pet_hand_64.png' : 'cat_wand_64.png'}`;
+    touchDragIcon.alt = '';
+    touchDragIcon.setAttribute('aria-hidden', 'true');
+    document.body.append(touchDragIcon);
+  }
+  if (!state.dragging) return;
+  if (event.cancelable) event.preventDefault();
+  touchDragIcon.style.transform = `translate3d(${event.clientX - 28}px, ${event.clientY - 28}px, 0)`;
+  updateTouchDragTarget(state, event.clientX, event.clientY);
+}, {passive: false});
+document.addEventListener('pointerup', event => endTouchDrag(event.pointerId));
+document.addEventListener('pointercancel', event => endTouchDrag(event.pointerId));
+window.addEventListener('blur', () => endTouchDrag());
 
 document.addEventListener('change', event => {
   const select = event.target.closest('[data-scene-select]');
@@ -1137,10 +1270,9 @@ $('cat-stage').addEventListener('click', event => {
     return;
   }
   closeCatMovePopover();
+  const mode = interactionMode === 'pet' ? 'pet' : 'wand';
   runAction(async () => {
-    const state = await api('/api/cats/interact', {cat_id: actor.dataset.catId, mode: interactionMode === 'pet' ? 'pet' : 'wand'});
-    render(state);
-    reactToInteraction(actor.dataset.catId, interactionMode, state.interaction_result);
+    await interactWithCat(actor.dataset.catId, mode);
   });
 });
 
@@ -1169,6 +1301,24 @@ document.addEventListener('click', event => {
   closeCatMovePopover();
 });
 window.addEventListener('resize', closeCatMovePopover);
+function constrainCatsToStage() {
+  if (!currentState) return;
+  const stage = $('cat-stage').getBoundingClientRect();
+  if (!stage.width || !stage.height) return;
+  for (const cat of currentState.collection) {
+    const motion = catMotionStates.get(cat.id);
+    if (!motion) continue;
+    constrainCatMotion(motion, cat, stage);
+  }
+  renderCats(currentState);
+}
+const scheduleCatBounds = () => window.requestAnimationFrame(constrainCatsToStage);
+window.addEventListener('resize', () => {
+  setupAudioControls();
+  scheduleCatBounds();
+});
+window.matchMedia('(max-width: 768px)').addEventListener('change', scheduleCatBounds);
+new ResizeObserver(scheduleCatBounds).observe($('cat-stage'));
 
 $('garden-walk-btn').addEventListener('click', () => runAction(async () => {
   const state = await api('/api/cats/garden-walk', {cat_id: $('garden-walk-btn').dataset.catId});

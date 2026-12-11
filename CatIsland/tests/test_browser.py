@@ -63,6 +63,18 @@ class BrowserTests(unittest.TestCase):
             video_dir = ARTIFACTS / 'scene-animation-after-v4'
             video_dir.mkdir(parents=True, exist_ok=True)
             context_options['record_video_dir'] = str(video_dir)
+        if self._testMethodName in (
+            'test_mobile_hud_controls_fit_and_respond_to_touch',
+            'test_mobile_navigation_popups_and_cat_bounds',
+            'test_mobile_weekly_checkin_hud_and_fixed_audio_labels',
+            'test_mobile_dragging_interaction_buttons_onto_cats',
+            'test_mobile_minigame_three_columns_and_floating_panel_close',
+        ):
+            context_options.update(is_mobile=True, has_touch=True)
+        if self._testMethodName == 'test_mobile_hud_controls_fit_and_respond_to_touch':
+            context_options['viewport'] = {'width': 320, 'height': 568}
+        if self._testMethodName == 'test_mobile_dragging_interaction_buttons_onto_cats':
+            context_options['viewport'] = {'width': 375, 'height': 844}
         self.context = self.browser.new_context(**context_options)
         # 原專案使用 Google Fonts；本機驗收以系統字型完成，避免外部網路干擾。
         self.context.route('https://fonts.googleapis.com/**', lambda route: route.fulfill(status=200, content_type='text/css', body=''))
@@ -209,24 +221,29 @@ class BrowserTests(unittest.TestCase):
             expect(self.page.locator('#toast')).to_contain_text('親密度已滿 10/10')
 
     def test_travel_live_timer_latest_result_and_reload(self):
+        if self.page.locator('#initial-modal').is_visible():
+            self.page.locator('[data-initial-cat="orange"]').click()
+            expect(self.page.locator('#initial-modal')).to_be_hidden()
+
         self.panel('travel')
         expect(self.page.locator('#latest-travel-result')).to_contain_text('第一次回家')
-        self.page.locator('#travel-cat-select').select_option('gray')
         self.page.locator('#travel-button').click()
         expect(self.page.locator('#travel-button')).to_be_disabled()
-        expect(self.page.locator('#travel-status')).to_contain_text('灰灰')
-        expect(self.page.locator('#travel-status')).to_contain_text('還需要 15 秒')
-        self.assertEqual(self.page.locator('.cat-actor[data-cat-id="gray"]').count(), 0)
+        expect(self.page.locator('#travel-status')).to_have_text('旅行剩餘 10 秒')
+        self.assertEqual(self.page.locator('.cat-actor[data-cat-id="orange"]').count(), 0)
         self.panel('care')
-        self.page.locator('[data-care-cat="gray"]').click()
+        self.page.locator('[data-care-cat="orange"]').click()
         expect(self.page.locator('[data-feed="fish"]')).to_be_disabled()
         expect(self.page.locator('#care-status')).to_contain_text('旅行中')
-        type(self).clock += timedelta(seconds=game.TRAVEL_SECONDS)
-        # 等前端原有三秒輪詢，證明旅行完成會自動更新。
+        type(self).clock += timedelta(seconds=game.TRAVEL_SECONDS - 1)
+        expect(self.page.locator('#travel-status')).to_have_text('旅行剩餘 1 秒', timeout=4000)
+        type(self).clock += timedelta(seconds=1)
+        # 等前端輪詢，證明十秒後旅行完成會自動更新。
         expect(self.page.locator('[data-feed="fish"]')).to_be_enabled(timeout=8000)
         self.panel('travel')
-        expect(self.page.locator('#latest-travel-result')).to_contain_text('出發夥伴：灰灰')
-        result = copy.deepcopy(self.read()['last_travel_result'])
+        expect(self.page.locator('#latest-travel-result')).to_contain_text('出發夥伴：橘橘')
+        expect(self.page.locator('#travel-status')).to_have_text('旅行時間為 10 秒')
+        result = self.page.evaluate('currentState.last_travel_result')
         expect(self.page.locator('#latest-travel-result')).to_contain_text(f"金幣 ＋{result['coins']}")
         self.assertIn(result['coins'], (5, 10, 15, 20))
         self.page.screenshot(path=str(ARTIFACTS / 'desktop-travel-result.png'))
@@ -235,7 +252,7 @@ class BrowserTests(unittest.TestCase):
         expect(self.page.locator('#latest-travel-result')).to_contain_text(f"金幣 ＋{result['coins']}")
         self.page.locator('#travel-button').click()
         expect(self.page.locator('#travel-button')).to_be_disabled()
-        self.assertEqual(self.read()['last_travel_result'], result)
+        self.assertEqual(self.page.evaluate('currentState.last_travel_result'), result)
 
     def test_beach_shell_is_saved_and_displayed_in_travel_result(self):
         destination = LOCATIONS['marshmallow_beach']
@@ -471,6 +488,281 @@ class BrowserTests(unittest.TestCase):
         self.assertEqual(self.page.locator('#daily-task-grid .daily-task').first.evaluate(
             '(card) => getComputedStyle(card).display'), 'flex')
 
+    def test_wand_daily_task_is_unlocked_at_level_one(self):
+        self.data['cat_profiles'] = {'orange': {'growth': 0, 'level': 1, 'intimacy': 0}}
+        self.write(self.data)
+        self.refresh()
+        self.panel('daily')
+
+        task = self.page.locator('[data-task="wand"]')
+        expect(task).to_be_visible()
+        self.assertNotIn('locked', task.get_attribute('class').split())
+        expect(task.locator('[data-task-claim="wand"]')).to_have_text('進度 0 / 2')
+        self.assertEqual(task.evaluate('(card) => getComputedStyle(card).opacity'), '1')
+
+    def test_mobile_hud_controls_fit_and_respond_to_touch(self):
+        def tap(selector):
+            self.page.locator(selector).tap()
+
+        self.page.set_viewport_size({'width': 320, 'height': 568})
+        if self.page.locator('#initial-modal').is_visible():
+            tap('[data-initial-cat="orange"]')
+            expect(self.page.locator('#initial-modal')).to_be_hidden()
+        boxes = self.page.evaluate("""() => {
+          const selectors = ['.scene-caption', '.resource-hud', '.scene-toolbar',
+            '.interaction-toolbar', '.audio-controls', '.minigame-entry-btn', '.side-rail'];
+          const boxes = Object.fromEntries(selectors.map(selector => {
+            const rect = document.querySelector(selector).getBoundingClientRect();
+            return [selector, {x: rect.x, y: rect.y, right: rect.right, bottom: rect.bottom,
+              width: rect.width, height: rect.height}];
+          }));
+          const stage = document.querySelector('#cat-stage').getBoundingClientRect();
+          boxes.stage = {x: stage.x, y: stage.y, width: stage.width, height: stage.height};
+          boxes.bounds = sceneMovementBounds(currentState.collection[0].scene, stage);
+          boxes.cats = [...document.querySelectorAll('.cat-actor')].map(cat => {
+            const rect = cat.getBoundingClientRect();
+            return {id: cat.dataset.catId, x: rect.x, y: rect.y, right: rect.right, bottom: rect.bottom,
+              style: cat.style.cssText, motion: catMotionStates.get(cat.dataset.catId)};
+          });
+          return boxes;
+        }""")
+        for selector in ('.scene-caption', '.resource-hud', '.scene-toolbar',
+                         '.interaction-toolbar', '.audio-controls', '.minigame-entry-btn'):
+            self.assertGreaterEqual(boxes[selector]['x'], 0, selector)
+            self.assertLessEqual(boxes[selector]['right'], 320, selector)
+        self.assertAlmostEqual(boxes['.scene-caption']['y'], boxes['.resource-hud']['y'], delta=2)
+        self.assertFalse(
+            boxes['.scene-caption']['x'] < boxes['.resource-hud']['right'] and
+            boxes['.resource-hud']['x'] < boxes['.scene-caption']['right'])
+        self.assertGreaterEqual(boxes['.scene-toolbar']['y'], boxes['.minigame-entry-btn']['bottom'])
+        self.assertLess(boxes['.audio-controls']['bottom'], boxes['.side-rail']['y'])
+        controls = [boxes[selector] for selector in
+                    ('.scene-toolbar', '.interaction-toolbar', '.audio-controls')]
+        for index, control_box in enumerate(controls):
+            for other_box in controls[index + 1:]:
+                self.assertFalse(
+                    control_box['x'] < other_box['right'] and other_box['x'] < control_box['right'] and
+                    control_box['y'] < other_box['bottom'] and other_box['y'] < control_box['bottom'])
+            for cat_box in boxes['cats']:
+                self.assertFalse(
+                    control_box['x'] < cat_box['right'] and cat_box['x'] < control_box['right'] and
+                    control_box['y'] < cat_box['bottom'] and cat_box['y'] < control_box['bottom'],
+                    (control_box, cat_box, boxes['stage'], boxes['bounds']))
+        for cat_box in boxes['cats']:
+            self.assertLessEqual(cat_box['bottom'], boxes['.interaction-toolbar']['y'] - 10,
+                                 (cat_box, boxes['.interaction-toolbar'], boxes['stage']))
+
+        tap('[data-scene="garden"]')
+        expect(self.page.locator('[data-scene="garden"]')).to_have_attribute('aria-pressed', 'true')
+        tap('[data-mode="wand"]')
+        expect(self.page.locator('[data-mode="wand"]')).to_have_attribute('aria-pressed', 'true')
+        tap('#music-toggle')
+        expect(self.page.locator('#music-toggle')).to_have_attribute('aria-pressed', 'false')
+        tap('#sound-toggle')
+        expect(self.page.locator('#sound-toggle')).to_have_attribute('aria-pressed', 'false')
+        tap('#checkin-btn')
+        expect(self.page.locator('#panel-checkin')).to_be_visible()
+        tap('#panel-checkin [data-close]')
+        expect(self.page.locator('#panel-checkin')).to_be_hidden()
+        tap('#minigame-btn')
+        expect(self.page.locator('#panel-minigame')).to_be_visible()
+
+    def test_mobile_navigation_popups_and_cat_bounds(self):
+        if self.page.locator('#initial-modal').is_visible():
+            self.page.locator('[data-initial-cat="orange"]').click()
+            expect(self.page.locator('#initial-modal')).to_be_hidden()
+
+        menu = self.page.locator('.side-menu .menu-button')
+        expect(menu).to_have_count(8)
+        self.assertEqual(menu.locator('span').all_text_contents(),
+                         ['小屋', '照顧', '旅行', '圖鑑', '商店', '明信片', '背包', '小目標'])
+
+        self.page.set_viewport_size({'width': 1280, 'height': 720})
+        rail_box = self.page.locator('.side-rail').bounding_box()
+        world_box = self.page.locator('.world').bounding_box()
+        self.assertEqual(rail_box['x'], 0)
+        self.assertEqual(rail_box['width'], 94)
+        self.assertEqual(rail_box['height'], 720)
+        self.assertAlmostEqual(world_box['x'], rail_box['x'] + rail_box['width'])
+        self.assertEqual(world_box['height'], 720)
+        desktop_boxes = [button.bounding_box() for button in menu.all()]
+        self.assertTrue(all(rail_box['y'] <= box['y'] and
+                            box['y'] + box['height'] <= rail_box['y'] + rail_box['height']
+                            for box in desktop_boxes))
+        desktop_actor = self.page.locator('.cat-actor').first.bounding_box()
+        desktop_control_top = self.page.locator(
+            '.audio-controls, .scene-toolbar, .interaction-toolbar').evaluate_all(
+                '(els) => Math.min(...els.map(el => el.getBoundingClientRect().top))')
+        self.assertLessEqual(desktop_actor['y'] + desktop_actor['height'],
+                             desktop_control_top - 10)
+        self.assertLessEqual(max(box['width'] for box in desktop_boxes) -
+                             min(box['width'] for box in desktop_boxes), 1)
+        expect(self.page.locator('[data-panel="home"]')).to_be_visible()
+        self.page.locator('[data-panel="care"]').click()
+        expect(self.page.locator('#panel-care')).to_be_visible()
+        self.page.locator('[data-panel="home"]').click()
+        expect(self.page.locator('#panel-care')).to_be_hidden()
+        expect(self.page.locator('[data-panel="home"]')).to_have_attribute('aria-pressed', 'true')
+
+        self.assertEqual(self.page.locator('.scene-toolbar').evaluate(
+            '(el) => getComputedStyle(el).bottom'), '18px')
+        self.assertEqual(self.page.locator('.interaction-toolbar').evaluate(
+            '(el) => getComputedStyle(el).bottom'), '18px')
+        self.assertEqual(self.page.locator('.audio-controls').evaluate(
+            '(el) => getComputedStyle(el).bottom'), '18px')
+
+        for width in (375, 390):
+            self.page.set_viewport_size({'width': width, 'height': 844})
+            mobile_menu = self.page.locator('.side-menu .menu-button:visible')
+            expect(mobile_menu).to_have_count(7)
+            self.assertEqual(mobile_menu.locator('span').all_text_contents(),
+                             ['照顧', '旅行', '圖鑑', '商店', '明信片', '背包', '小目標'])
+            button_boxes = [button.bounding_box() for button in mobile_menu.all()]
+            self.assertTrue(all(box['x'] >= 0 and box['x'] + box['width'] <= width
+                                for box in button_boxes), (width, button_boxes))
+            self.assertLessEqual(max(box['width'] for box in button_boxes) -
+                                 min(box['width'] for box in button_boxes), 1)
+            self.assertTrue(all(button.evaluate(
+                '(el) => getComputedStyle(el.querySelector("span")).whiteSpace') == 'nowrap'
+                for button in mobile_menu.all()))
+            self.assertFalse(self.page.evaluate('document.documentElement.scrollWidth > innerWidth'))
+
+            for name in ('care', 'travel', 'collection', 'shop', 'postcards', 'backpack', 'daily'):
+                self.page.locator(f'[data-panel="{name}"]').tap()
+                panel = self.page.locator(f'#panel-{name}')
+                expect(panel).to_be_visible()
+                self.assertFalse(panel.evaluate('(el) => el.scrollWidth > el.clientWidth + 1'), name)
+                self.assertGreaterEqual(panel.bounding_box()['x'], 0, name)
+                self.assertLessEqual(panel.bounding_box()['x'] + panel.bounding_box()['width'], width, name)
+                if name in ('collection', 'shop'):
+                    grid = panel.locator('.collection-grid') if name == 'collection' else panel.locator('#shop-grid')
+                    self.assertEqual(len(grid.evaluate('(el) => getComputedStyle(el).gridTemplateColumns.split(" ")')), 3)
+                    for card in panel.locator('.cat-card, .shop-card').all():
+                        self.assertFalse(card.evaluate(
+                            '(el) => [...el.querySelectorAll("button")].some(button => button.scrollWidth > button.clientWidth + 1)'))
+                if name == 'daily':
+                    grid = panel.locator('.daily-task-grid')
+                    self.assertEqual(len(grid.evaluate('(el) => getComputedStyle(el).gridTemplateColumns.split(" ")')), 2)
+                    self.assertEqual(panel.locator('.daily-task').first.evaluate(
+                        '(el) => getComputedStyle(el).flexDirection'), 'column-reverse')
+            self.assertFalse(self.page.evaluate('document.documentElement.scrollWidth > innerWidth'))
+
+            for scene in ('living_room', 'bedroom', 'garden'):
+                self.page.evaluate("""async scene => {
+                  const state = await api('/api/cats/scene', {cat_id: 'orange', scene});
+                  render(state);
+                }""", scene)
+                self.page.wait_for_function(
+                    f"currentState.scene_assignments.orange === '{scene}'")
+                self.page.locator(f'[data-scene="{scene}"]').tap()
+                expect(self.page.locator(f'[data-scene="{scene}"]')).to_have_attribute('aria-pressed', 'true')
+                actors = self.page.locator('.cat-actor')
+                expect(actors).to_have_count(1)
+                actor_box = actors.first.bounding_box()
+                stage_box = self.page.locator('#cat-stage').bounding_box()
+                toolbar_box = self.page.locator('.interaction-toolbar').bounding_box()
+                rail_box = self.page.locator('.side-rail').bounding_box()
+                self.assertGreaterEqual(actor_box['x'], stage_box['x'])
+                self.assertLessEqual(actor_box['x'] + actor_box['width'], stage_box['x'] + stage_box['width'])
+                self.assertLessEqual(actor_box['y'] + actor_box['height'], toolbar_box['y'] - 10)
+                self.assertLess(toolbar_box['y'], rail_box['y'])
+
+    def test_mobile_weekly_checkin_hud_and_fixed_audio_labels(self):
+        if self.page.locator('#initial-modal').is_visible():
+            self.page.locator('[data-initial-cat="orange"]').tap()
+            expect(self.page.locator('#initial-modal')).to_be_hidden()
+
+        expect(self.page.locator('#music-toggle')).to_have_text('聲音')
+        expect(self.page.locator('#sound-toggle')).to_have_text('音效')
+
+        for width in (375, 390):
+            self.page.set_viewport_size({'width': width, 'height': 844})
+            hud = self.page.locator('.resource-hud')
+            caption = self.page.locator('.scene-caption')
+            hud_box = hud.bounding_box()
+            caption_box = caption.bounding_box()
+            self.assertLessEqual(hud_box['x'] + hud_box['width'], width)
+            self.assertLessEqual(caption_box['x'] + caption_box['width'], hud_box['x'])
+            self.assertAlmostEqual(hud_box['width'], width - 126, delta=1)
+            self.assertFalse(self.page.evaluate('document.documentElement.scrollWidth > innerWidth'))
+
+            checkin_button = self.page.locator('#checkin-btn').bounding_box()
+            minigame_button = self.page.locator('#minigame-btn').bounding_box()
+            self.assertAlmostEqual(checkin_button['width'], minigame_button['width'], delta=1)
+            self.assertAlmostEqual(checkin_button['height'], minigame_button['height'], delta=1)
+            self.assertAlmostEqual(checkin_button['x'] + checkin_button['width'],
+                                   minigame_button['x'] + minigame_button['width'], delta=1)
+            self.assertAlmostEqual(checkin_button['height'], 28, delta=1)
+
+            music = self.page.locator('#music-toggle')
+            sound = self.page.locator('#sound-toggle')
+            self.assertEqual(music.bounding_box()['height'], 28)
+            self.assertEqual(sound.bounding_box()['height'], 28)
+            expect(music).to_have_text('聲音')
+            expect(sound).to_have_text('音效')
+            enabled_background = music.evaluate('(el) => getComputedStyle(el).backgroundColor')
+            music.tap()
+            expect(music).to_have_attribute('aria-pressed', 'false')
+            expect(music).to_have_text('聲音')
+            disabled_background = music.evaluate('(el) => getComputedStyle(el).backgroundColor')
+            self.assertNotEqual(enabled_background, disabled_background)
+            music.tap()
+            expect(music).to_have_attribute('aria-pressed', 'true')
+            sound_enabled_background = sound.evaluate(
+                '(el) => getComputedStyle(el).backgroundColor')
+            sound.tap()
+            expect(sound).to_have_attribute('aria-pressed', 'false')
+            expect(sound).to_have_text('音效')
+            self.assertNotEqual(sound_enabled_background,
+                                sound.evaluate('(el) => getComputedStyle(el).backgroundColor'))
+            sound.tap()
+            expect(sound).to_have_attribute('aria-pressed', 'true')
+
+            self.page.locator('#checkin-btn').tap()
+            panel = self.page.locator('#panel-checkin')
+            expect(panel).to_be_visible()
+            grid = self.page.locator('#checkin-grid')
+            self.assertEqual(len(grid.evaluate(
+                '(el) => getComputedStyle(el).gridTemplateColumns.split(" ")')), 7)
+            self.assertFalse(grid.evaluate('(el) => el.scrollWidth > el.clientWidth + 1'))
+            self.assertFalse(panel.evaluate('(el) => el.scrollWidth > el.clientWidth + 1'))
+            days = self.page.locator('.checkin-day')
+            expect(days).to_have_count(7)
+            expect(days.first).to_be_visible()
+            today = panel.locator('.checkin-day.is-today')
+            expect(today.locator('.checkin-day-marker')).to_have_text('今天')
+            self.assertRegex(today.locator('.checkin-date').inner_text(), r'^\d{2}/\d{2}$')
+            self.assertNotRegex(panel.locator('#checkin-grid').inner_text(),
+                                r'留白的一天|等你來|已簽到|今天\s*(?:</span>)?$')
+            boxes = days.evaluate_all(
+                '(els) => els.map(el => { const rect = el.getBoundingClientRect(); return {width: rect.width, height: rect.height}; })')
+            self.assertTrue(all(box['width'] > 0 and box['height'] > 0 for box in boxes), boxes)
+            self.assertLessEqual(max(box['width'] for box in boxes) -
+                                 min(box['width'] for box in boxes), 1)
+            self.assertLessEqual(max(box['height'] for box in boxes) -
+                                 min(box['height'] for box in boxes), 1)
+            for day in days.all():
+                self.assertFalse(day.evaluate('(el) => el.scrollWidth > el.clientWidth + 1'))
+                self.assertLessEqual(day.locator('b').evaluate(
+                    '(el) => el.getBoundingClientRect().height'), 16)
+                self.assertLessEqual(day.locator('.checkin-date').evaluate(
+                    '(el) => el.getBoundingClientRect().height'), 16)
+                self.assertLessEqual(day.locator('span').evaluate(
+                    '(el) => el.getBoundingClientRect().height'), 24)
+                self.assertLess(
+                    day.locator('.checkin-day-marker').bounding_box()['y'],
+                    day.locator('.stamp-slot').bounding_box()['y'])
+                self.assertLess(
+                    day.locator('.stamp-slot').bounding_box()['y'] +
+                    day.locator('.stamp-slot').bounding_box()['height'],
+                    day.locator('.checkin-date').bounding_box()['y'])
+                stamp = day.locator('.stamp-slot').bounding_box()
+                self.assertGreaterEqual(stamp['width'], 26)
+                self.assertLessEqual(stamp['width'], 32)
+                self.assertAlmostEqual(stamp['width'], stamp['height'], delta=1)
+            panel.locator('[data-close]').tap()
+            expect(panel).to_be_hidden()
+
     def test_collection_select_levels_and_exclusive_per_cat_modes(self):
         self.data['cat_profiles'] = {
             'orange': {'growth': 0, 'level': 1},
@@ -685,13 +977,13 @@ class BrowserTests(unittest.TestCase):
             expect(self.page.locator(f'#panel-{panel_name}')).to_be_visible()
             expect(cursor).to_be_hidden()
             self.assertEqual(self.page.locator(f'[data-panel="{panel_name}"]').evaluate('(el) => getComputedStyle(el).cursor'), 'pointer')
-            self.page.locator('[data-panel="home"]').click()
+            self.page.locator(f'#panel-{panel_name} [data-close]').click()
             expect(self.page.locator(f'#panel-{panel_name}')).to_be_hidden()
             self.assertEqual(self.page.locator('[data-mode="wand"]').get_attribute('aria-pressed'), 'true')
         self.page.locator('#checkin-btn').click()
         expect(self.page.locator('#panel-checkin')).to_be_visible()
         expect(cursor).to_be_hidden()
-        self.page.locator('[data-panel="home"]').click()
+        self.page.locator('#panel-checkin [data-close]').click()
         self.page.screenshot(path=str(ARTIFACTS / 'cursor-normal-on-menu.png'))
         self.assertEqual(self.page.locator('[data-mode="wand"]').get_attribute('aria-pressed'), 'true')
         self.page.mouse.move(700, 400)
@@ -890,7 +1182,7 @@ class BrowserTests(unittest.TestCase):
             self.page.wait_for_function(
                 f"currentState.scene_assignments['{cat_id}'] === 'living_room'")
         self.assertEqual(set(self.read()['scene_assignments'].values()), {'living_room'})
-        self.page.locator('[data-panel="home"]').click()
+        self.page.locator('#panel-care [data-close]').click()
         self.page.locator('[data-scene="living_room"]').click()
         all_same = []
         for index in range(31):
@@ -931,7 +1223,7 @@ class BrowserTests(unittest.TestCase):
                 for cat_id in cat_ids)
             self.assertGreater(changed, 0, (panel, before, after))
             panel_motion.append({'panel': panel, 'cats_with_coordinate_change': changed})
-            self.page.locator('[data-panel="home"]').click()
+            self.page.locator(f'#panel-{panel} [data-close]').click()
         trace['desktop']['page_panels'] = panel_motion
 
         self.panel('care')
@@ -940,7 +1232,7 @@ class BrowserTests(unittest.TestCase):
         self.page.locator('#care-scene-select').select_option('bedroom')
         self.page.wait_for_function("currentState.scene_assignments.tuxedo === 'bedroom'")
         self.assertEqual(self.read()['scene_assignments']['tuxedo'], 'bedroom')
-        self.page.locator('[data-panel="home"]').click()
+        self.page.locator('#panel-care [data-close]').click()
         self.page.locator('[data-scene="bedroom"]').click()
         observe_scene(self.page, 'bedroom', 15)
         self.assertEqual(self.read()['scene_assignments']['orange'], 'living_room')
@@ -953,7 +1245,6 @@ class BrowserTests(unittest.TestCase):
         self.assertEqual(self.page.evaluate('window.__movementLoopStartCount'), loop_count)
         self.page.locator('[data-mode="wand"]').click()
 
-        self.page.locator('[data-panel="home"]').click()
         self.page.locator('[data-scene="living_room"]').click()
         self.panel('travel')
         self.page.locator('#travel-cat-select').select_option('orange')
@@ -963,7 +1254,7 @@ class BrowserTests(unittest.TestCase):
         type(self).clock += timedelta(seconds=game.TRAVEL_SECONDS)
         self.refresh()
         self.page.wait_for_function('currentState.travel === null')
-        self.page.locator('[data-panel="home"]').click()
+        self.page.locator('#panel-travel [data-close]').click()
         self.page.locator('[data-scene="living_room"]').click()
         returned_samples = [sample_actors(self.page)]
         for _ in range(16):
@@ -1020,7 +1311,7 @@ class BrowserTests(unittest.TestCase):
                     mobile_scene_select.select_option(scene)
                     page.wait_for_function(
                         f"currentState.scene_assignments['{cat_id}'] === '{scene}'")
-            page.locator('[data-panel="home"]').click()
+            page.locator('#panel-care [data-close]').click()
             for scene in scene_order:
                 trace['mobile'][scene] = observe_scene(page, scene, 15, mobile=True)
                 page.screenshot(path=str(ARTIFACTS / f'animation-v4-mobile-{scene}.png'))
@@ -1172,6 +1463,135 @@ class BrowserTests(unittest.TestCase):
         finally:
             mobile.close()
 
+    def test_mobile_dragging_interaction_buttons_onto_cats(self):
+        if self.page.locator('#initial-modal').is_visible():
+            self.page.locator('[data-initial-cat="orange"]').tap()
+            expect(self.page.locator('#initial-modal')).to_be_hidden()
+
+        actor = self.page.locator('.cat-actor[data-cat-id="orange"]')
+        expect(actor).to_be_visible()
+        self.assertEqual(self.page.locator('[data-mode="pet"] .interaction-icon').evaluate(
+            '(el) => el.naturalWidth'), 64)
+        self.assertEqual(self.page.locator('[data-mode="wand"] .interaction-icon').evaluate(
+            '(el) => el.naturalWidth'), 64)
+        cdp = self.context.new_cdp_session(self.page)
+
+        def dispatch_touch(event_type, x=None, y=None):
+            points = [] if event_type == 'touchEnd' else [
+                {'x': x, 'y': y, 'id': 1, 'radiusX': 1, 'radiusY': 1, 'force': 1},
+            ]
+            cdp.send('Input.dispatchTouchEvent', {
+                'type': event_type,
+                'touchPoints': points,
+            })
+
+        for mode in ('pet', 'wand'):
+            button = self.page.locator(f'[data-mode="{mode}"]')
+            self.assertEqual(button.evaluate('(el) => getComputedStyle(el).touchAction'), 'none')
+            before_count = self.page.evaluate(
+                f"currentState.daily_interactions.cats.orange?.{mode}?.count || 0")
+            before_progress = self.page.evaluate(
+                f"currentState.daily_tasks.items.find(task => task.id === '{mode}').progress")
+            actor_box = actor.bounding_box()
+            button_box = button.bounding_box()
+            y = actor_box['y'] + actor_box['height'] / 2
+            start_x = button_box['x'] + button_box['width'] / 2
+            start_y = button_box['y'] + button_box['height'] / 2
+            dispatch_touch('touchStart', start_x, start_y)
+            for step in range(1, 6):
+                ratio = step / 5
+                dispatch_touch('touchMove',
+                               start_x + (actor_box['x'] + 18 - start_x) * ratio,
+                               start_y + (y - start_y) * ratio)
+            tool = self.page.locator('.touch-drag-tool')
+            expect(tool).to_be_visible()
+            self.assertEqual(tool.evaluate('(el) => getComputedStyle(el).pointerEvents'), 'none')
+            for step in range(1, 9):
+                dispatch_touch('touchMove', actor_box['x'] + 18 +
+                               (actor_box['width'] - 36) * step / 8, y)
+            for step in range(1, 9):
+                dispatch_touch('touchMove', actor_box['x'] + actor_box['width'] - 18 -
+                               (actor_box['width'] - 36) * step / 8, y)
+            dispatch_touch('touchEnd')
+
+            self.page.wait_for_function(
+                f"(currentState.daily_interactions.cats.orange?.{mode}?.count || 0) > {before_count}")
+            self.assertGreater(
+                self.page.evaluate(
+                    f"currentState.daily_tasks.items.find(task => task.id === '{mode}').progress"),
+                before_progress)
+            expect(button).to_have_attribute('aria-pressed', 'false')
+            expect(tool).to_have_count(0)
+            if mode == 'pet':
+                self.page.wait_for_timeout(850)
+
+    def test_mobile_minigame_three_columns_and_floating_panel_close(self):
+        if self.page.locator('#initial-modal').is_visible():
+            self.page.locator('[data-initial-cat="orange"]').tap()
+            expect(self.page.locator('#initial-modal')).to_be_hidden()
+
+        for width in (375, 390):
+            self.page.set_viewport_size({'width': width, 'height': 844})
+            self.panel('minigame')
+            panel = self.page.locator('#panel-minigame')
+            for selector in ('.minigame-rps-grid', '.minigame-box-grid'):
+                grid = panel.locator(selector)
+                self.assertEqual(len(grid.evaluate(
+                    '(el) => getComputedStyle(el).gridTemplateColumns.split(" ")')), 3)
+                self.assertFalse(grid.evaluate('(el) => el.scrollWidth > el.clientWidth + 1'))
+                rows = grid.evaluate(
+                    '(el) => [...el.children].map(child => child.getBoundingClientRect().top)')
+                self.assertLessEqual(max(rows) - min(rows), 1, selector)
+            panel.locator('[data-close]').tap()
+            expect(panel).to_be_hidden()
+
+            self.panel('daily')
+            panel = self.page.locator('#panel-daily')
+            body = panel.locator('.panel-body')
+            panel.evaluate('el => { el.style.maxHeight = "200px"; }')
+            body.evaluate('el => { el.scrollTop = 150; }')
+            first_close_box = panel.locator('[data-close]').bounding_box()
+            first_heading_box = panel.locator('.panel-heading').bounding_box()
+            body.evaluate('el => { el.scrollTop = el.scrollHeight; }')
+            panel_box = panel.bounding_box()
+            close_box = panel.locator('[data-close]').bounding_box()
+            heading_box = panel.locator('.panel-heading').bounding_box()
+            self.assertGreater(body.evaluate('(el) => el.scrollTop'), 0)
+            self.assertEqual(panel.evaluate('(el) => el.scrollTop'), 0)
+            self.assertGreaterEqual(close_box['y'], panel_box['y'])
+            self.assertLessEqual(close_box['y'], panel_box['y'] + 20)
+            self.assertAlmostEqual(close_box['y'], first_close_box['y'], delta=1)
+            self.assertLess(heading_box['y'], first_heading_box['y'])
+            self.assertGreater(close_box['x'], panel_box['x'] + panel_box['width'] / 2)
+            self.assertAlmostEqual(close_box['x'] + close_box['width'],
+                                   panel_box['x'] + panel_box['width'] - 14, delta=1)
+            panel.locator('[data-close]').tap()
+            expect(panel).to_be_hidden()
+
+    def test_desktop_panel_heading_scrolls_with_floating_close(self):
+        if self.page.locator('#initial-modal').is_visible():
+            self.page.locator('[data-initial-cat="orange"]').click()
+            expect(self.page.locator('#initial-modal')).to_be_hidden()
+
+        self.panel('daily')
+        panel = self.page.locator('#panel-daily')
+        body = panel.locator('.panel-body')
+        panel.evaluate('el => { el.style.maxHeight = "220px"; }')
+        body.evaluate('el => { el.scrollTop = 150; }')
+        close_before = panel.locator('[data-close]').bounding_box()
+        heading_before = panel.locator('.panel-heading').bounding_box()
+        body.evaluate('el => { el.scrollTop = el.scrollHeight; }')
+        close_after = panel.locator('[data-close]').bounding_box()
+        heading_after = panel.locator('.panel-heading').bounding_box()
+        panel_box = panel.bounding_box()
+        self.assertGreater(body.evaluate('(el) => el.scrollTop'), 0)
+        self.assertAlmostEqual(close_before['y'], close_after['y'], delta=1)
+        self.assertLess(heading_after['y'], heading_before['y'])
+        self.assertAlmostEqual(close_after['x'] + close_after['width'],
+                               panel_box['x'] + panel_box['width'] - 14, delta=1)
+        panel.locator('[data-close]').click()
+        expect(panel).to_be_hidden()
+
     def test_no_broken_chinese_or_missing_local_assets(self):
         for file in ('app.py', 'game_catalog.py', 'static/app.js', 'templates/index.html'):
             text = (ROOT / file).read_text(encoding='utf-8')
@@ -1193,6 +1613,10 @@ class BrowserTests(unittest.TestCase):
             self.assertEqual(response.status, 200)
 
     def test_minigame_standalone_panel_visuals_and_daily_limits(self):
+        if self.page.locator('#initial-modal').is_visible():
+            self.page.locator('[data-initial-cat="orange"]').click()
+            expect(self.page.locator('#initial-modal')).to_be_hidden()
+
         checkin_box = self.page.locator('#checkin-btn').bounding_box()
         minigame_btn = self.page.locator('#minigame-btn')
         expect(minigame_btn).to_be_visible()
