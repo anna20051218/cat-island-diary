@@ -1534,6 +1534,25 @@ class BrowserTests(unittest.TestCase):
             self.page.set_viewport_size({'width': width, 'height': 844})
             self.panel('minigame')
             panel = self.page.locator('#panel-minigame')
+            panel_body = panel.locator('.panel-body')
+            self.assertEqual(panel_body.evaluate(
+                '(el) => getComputedStyle(el).paddingRight'), '16px')
+            self.assertEqual(panel_body.evaluate(
+                '(el) => getComputedStyle(el).scrollbarWidth'), 'thin')
+            self.assertEqual(panel_body.evaluate(
+                '(el) => getComputedStyle(el, "::-webkit-scrollbar").width'), '4px')
+            close = panel.locator('[data-close]')
+            close_style = close.evaluate("""el => {
+              const style = getComputedStyle(el);
+              return {width: style.width, height: style.height, minWidth: style.minWidth,
+                padding: style.padding, display: style.display, alignItems: style.alignItems,
+                justifyContent: style.justifyContent, lineHeight: style.lineHeight};
+            }""")
+            self.assertEqual(close_style, {
+                'width': '34px', 'height': '34px', 'minWidth': '34px', 'padding': '0px',
+                'display': 'flex', 'alignItems': 'center', 'justifyContent': 'center',
+                'lineHeight': '24px',
+            })
             for selector in ('.minigame-rps-grid', '.minigame-box-grid'):
                 grid = panel.locator(selector)
                 self.assertEqual(len(grid.evaluate(
@@ -1576,6 +1595,12 @@ class BrowserTests(unittest.TestCase):
         self.panel('daily')
         panel = self.page.locator('#panel-daily')
         body = panel.locator('.panel-body')
+        self.assertEqual(body.evaluate(
+            '(el) => getComputedStyle(el).paddingRight'), '20px')
+        self.assertEqual(body.evaluate(
+            '(el) => getComputedStyle(el).scrollbarWidth'), 'thin')
+        self.assertEqual(body.evaluate(
+            '(el) => getComputedStyle(el, "::-webkit-scrollbar").width'), '4px')
         panel.evaluate('el => { el.style.maxHeight = "220px"; }')
         body.evaluate('el => { el.scrollTop = 150; }')
         close_before = panel.locator('[data-close]').bounding_box()

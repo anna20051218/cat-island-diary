@@ -1,12 +1,12 @@
 {
-  "coins": 200,
+  "coins": 220,
   "growth": 25,
   "level": 1,
   "inventory": {
     "fish": 1,
     "yarn": 1,
     "flower": 2,
-    "can": 0,
+    "can": 1,
     "shell": 2
   },
   "collection": [
@@ -48,7 +48,7 @@
       "new_cat": true
     }
   ],
-  "last_seen": "2026-12-11T16:16:50.440396+00:00",
+  "last_seen": "2026-12-11T16:36:43.054278+00:00",
   "initial_choice_confirmed": true,
   "minigame_daily": {
     "date": "2026-12-12",
@@ -149,7 +149,9 @@
   "schema_version": 4,
   "checkin_week": {
     "week_start": "2026-12-07",
-    "dates": [],
+    "dates": [
+      "2026-12-12"
+    ],
     "weekly_reward_claimed": false,
     "weekly_reward": null
   },
@@ -170,5 +172,6 @@
     },
     "friendship_points": 1,
     "message": "又遇見 灰灰 了！轉換成 1 點友情點數。"
-  }
+  },
+  "last_checkin": "2026-12-12"
 }
