@@ -1,0 +1,27 @@
+{
+  "finished_at_taiwan": "2026-12-11T18:16:13.096448+08:00",
+  "total": 94,
+  "passed": 92,
+  "failures": 1,
+  "errors": 1,
+  "skipped": 0,
+  "duration_seconds": 218.76,
+  "preservation": {
+    "production_save_unchanged": false,
+    "production_save_before_sha256": "f3a18aaa05d489e78a48158380b676bff8d9fad8af9f48c84e9aa0aacfe87c1b",
+    "production_save_sha256": "5c18ef7aacb61172ae198b8268c304fc4abdbcd899519addde77ccf4d10a18a8",
+    "historical_backup_save_sha256": "1c381d08341c68579bfee35d21d5741d96ca4a403f1f9fb34f93055354ef8d39",
+    "historical_backup_save_matches_current_before_tests": false,
+    "assets_unchanged_during_tests": true,
+    "all_original_static_files_unchanged": true,
+    "backup_manifest_verified": true,
+    "backup": "backups\\pre-final-v4-20261202-0102"
+  },
+  "browser": "Playwright Chromium / 真實 Flask HTTP / 獨立暫存存檔",
+  "viewports": [
+    "1440x900",
+    "390x844",
+    "320x568",
+    "844x390"
+  ]
+}

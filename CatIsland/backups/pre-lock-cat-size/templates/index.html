@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>貓島日誌</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='game.css', v='9') }}">
+</head>
+<body>
+  <div class="game-layout">
+    <aside class="side-rail" aria-label="遊戲功能">
+      <a class="game-mark" href="#home" aria-label="貓島日誌小屋">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 22 24 9l16 13v17H8z"/><path d="M19 39V27h10v12M15 19l-2-8 8 4m12 4 2-8-8 4"/></svg>
+      </a>
+      <nav class="side-menu">
+        <button class="menu-button" type="button" data-panel="home" aria-pressed="true" aria-label="小屋">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m7 22 17-14 17 14v18H7z"/><path d="M19 40V26h10v14M14 20v-8h6"/></svg><span>小屋</span>
+        </button>
+        <button class="menu-button" type="button" data-panel="care" aria-pressed="false" aria-label="照顧">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 25c7-8 27-8 34 0-5 10-29 10-34 0Z"/><path d="M10 24c3-10 9-14 14-14 6 0 12 4 14 14M19 22h.1M29 22h.1M22 28h4m-2-4 3 2-3 2-3-2z"/></svg><span>照顧</span>
+        </button>
+        <button class="menu-button" type="button" data-panel="travel" aria-pressed="false" aria-label="旅行">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="16" width="30" height="25" rx="5"/><path d="M18 16v-4a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v4M9 25h30M18 25v5m12-5v5M15 41v-3m18 3v-3"/></svg><span>旅行</span>
+        </button>
+        <button class="menu-button" type="button" data-panel="collection" aria-pressed="false" aria-label="圖鑑">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 10h22a5 5 0 0 1 5 5v24H14a5 5 0 0 1-5-5z"/><path d="M14 10v24a5 5 0 0 0 5 5M18 18h12M18 24h12M18 30h8M36 16h4v22h-4"/></svg><span>圖鑑</span>
+        </button>
+        <button class="menu-button" type="button" data-panel="shop" aria-pressed="false" aria-label="商店">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 18h30l-3 23H12zM7 18l4-9h26l4 9M18 18a6 6 0 0 0 12 0"/><path d="M18 29h12v12H18z"/></svg><span>商店</span>
+        </button>
+        <button class="menu-button" type="button" data-panel="postcards" aria-pressed="false" aria-label="明信片">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="11" width="36" height="27" rx="4"/><path d="m8 15 16 12 16-12M13 33h12M31 31h5"/></svg><span>明信片</span>
+        </button>
+        <button class="menu-button" type="button" data-panel="backpack" aria-pressed="false" aria-label="背包">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 15v-3a8 8 0 0 1 16 0v3M12 17h24l4 23H8z"/><path d="M16 19v-4h16v4M17 28h14v8H17zM8 27h5m22 0h5"/></svg><span>背包</span>
+        </button>
+      </nav>
+      <div class="rail-bottom"><span class="rail-paw" aria-hidden="true">✦</span></div>
+    </aside>
+
+    <main class="world" id="home">
+      <section class="room-scene" id="room-scene" aria-label="貓咪小屋室內場景">
+        <img class="room-illustration" src="{{ url_for('static', filename='assets/room_bg.jpg', v='1') }}" alt="" aria-hidden="true">
+        <div class="cat-stage" id="cat-stage" aria-label="客廳裡的貓咪們"></div>
+        <div class="scene-caption" aria-hidden="true"><span class="caption-light"></span><span><b>貓咪小屋</b><small>午後的陽光剛剛好</small></span></div>
+      </section>
+
+      <header class="resource-hud" aria-label="目前資源">
+        <div class="resource-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M14.8 8.7c-.6-.7-1.5-1-2.7-1-1.4 0-2.3.7-2.3 1.7 0 2.8 5.2 1.1 5.2 4.1 0 1.1-1 2-2.7 2-1.3 0-2.4-.5-3.1-1.3M12 6v12"/></svg><b id="coins">100</b></div>
+        <div class="resource-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13c4-5 12-6 16-2-2 6-11 8-16 2Z"/><path d="m5 13-3-3v7zm9-4 3-3m-8 5 .2.1m3-.8.2.1"/></svg><b id="resource-fish">2</b></div>
+        <div class="resource-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7zM8 5h8v3H8zM9 11v6m3-6v6m3-6v6"/></svg><b id="resource-can">1</b></div>
+        <div class="resource-chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.3 5.1 5.6.6-4.2 3.8 1.2 5.5-4.9-2.8-4.9 2.8 1.2-5.5-4.2-3.8 5.6-.6z"/></svg><b id="resource-friendship">0</b></div>
+      </header>
+
+      <section class="game-panel" id="panel-care" aria-labelledby="care-title" aria-hidden="true" hidden>
+        <div class="panel-heading"><div><span class="panel-kicker">LITTLE DAILY CARE</span><h1 id="care-title">照顧小橘</h1></div><button class="panel-close" type="button" data-close aria-label="關閉面板">×</button></div>
+        <div class="care-summary"><div class="mini-cat-mark" aria-hidden="true"><span></span></div><div><b id="cat-name">小橘</b><p>「喵～今天要陪我玩嗎？」</p></div><span class="care-level" id="level">Lv. 1</span></div>
+        <div class="growth-label"><span>成長值</span><b id="growth-text">0 / 50</b></div><div class="progress"><span id="growth-bar"></span></div>
+        <div class="panel-subheading"><h2>餵一點喜歡的</h2><small>讓小橘慢慢長大</small></div>
+        <div class="action-row"><span class="item-mark mark-fish" aria-hidden="true"></span><div class="action-info"><b>小魚乾</b><small>成長值 +10 · 持有 <span id="fish-count">2</span></small></div><button class="small-btn" data-feed="fish">餵食</button></div>
+        <div class="action-row"><span class="item-mark mark-can" aria-hidden="true"></span><div class="action-info"><b>貓罐頭</b><small>成長值 +25 · 持有 <span id="can-count">1</span></small></div><button class="small-btn" data-feed="can">餵食</button></div>
+      </section>
+
+      <section class="game-panel" id="panel-travel" aria-labelledby="travel-title" aria-hidden="true" hidden>
+        <div class="panel-heading"><div><span class="panel-kicker">A LITTLE ADVENTURE</span><h1 id="travel-title">準備旅行</h1></div><button class="panel-close" type="button" data-close aria-label="關閉面板">×</button></div>
+        <p class="panel-intro">選一位貓咪夥伴替牠準備行李，島上的新朋友正在等你。</p>
+        <label class="travel-cat-label" for="travel-cat-select">這次出發的夥伴</label>
+        <select class="travel-cat-select" id="travel-cat-select"></select>
+        <label class="choice"><input type="radio" name="bait" value="fish" checked><span class="item-mark mark-fish" aria-hidden="true"></span><span><b>小魚乾</b><small>一般旅行用品</small></span></label>
+        <label class="choice"><input type="radio" name="bait" value="yarn"><span class="item-mark mark-yarn" aria-hidden="true"></span><span><b>毛線球</b><small>有機會吸引稀有貓咪</small></span></label>
+        <button class="primary-btn" id="travel-button">讓小橘出發</button>
+        <div class="travel-status" id="travel-status" aria-live="polite">準備好就可以出發囉！</div>
+        <p class="travel-note">旅行時間為測試版 1 分鐘。離開網頁也會繼續計時。</p>
+      </section>
+
+      <section class="game-panel wide-panel" id="panel-collection" aria-labelledby="collection-title" aria-hidden="true" hidden>
+        <div class="panel-heading"><div><span class="panel-kicker">MEET EVERY LITTLE FRIEND</span><h1 id="collection-title">貓咪圖鑑</h1></div><button class="panel-close" type="button" data-close aria-label="關閉面板">×</button></div>
+        <span class="visually-hidden" id="collection-progress">0 / 6</span><span class="panel-count" id="collection-pill">已收集 0 / 6</span><div class="collection-grid" id="collection-grid"></div>
+      </section>
+
+      <section class="game-panel wide-panel" id="panel-shop" aria-labelledby="shop-title" aria-hidden="true" hidden>
+        <div class="panel-heading"><div><span class="panel-kicker">A LITTLE SHOP BY THE SEA</span><h1 id="shop-title">小島商店</h1></div><button class="panel-close" type="button" data-close aria-label="關閉面板">×</button></div>
+        <div class="shop-grid" id="shop-grid"></div>
+      </section>
+
+      <section class="game-panel wide-panel" id="panel-postcards" aria-labelledby="postcards-title" aria-hidden="true" hidden>
+        <div class="panel-heading"><div><span class="panel-kicker">GREETINGS FROM THE ISLAND</span><h1 id="postcards-title">旅行明信片 <small id="postcard-count">0 張</small></h1></div><button class="panel-close" type="button" data-close aria-label="關閉面板">×</button></div>
+        <div class="postcard-grid" id="postcard-grid"></div>
+      </section>
+
+      <section class="game-panel" id="panel-backpack" aria-labelledby="backpack-title" aria-hidden="true" hidden>
+        <div class="panel-heading"><div><span class="panel-kicker">PACKED FOR THE ISLAND</span><h1 id="backpack-title">我的背包</h1></div><button class="panel-close" type="button" data-close aria-label="關閉面板">×</button></div>
+        <div class="inventory-grid" id="inventory-grid"></div>
+      </section>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </main>
+  </div>
+  <script src="{{ url_for('static', filename='app.js', v='7') }}"></script>
+</body>
+</html>

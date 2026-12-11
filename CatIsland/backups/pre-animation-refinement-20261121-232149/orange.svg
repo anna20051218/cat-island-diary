@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" role="img" aria-label="橘色貓咪角色">
+  <g data-pose="walk" class="cat-pose pose-walk">
+    <path class="cat-tail" d="M157 105c29 2 38-14 42-32 3-13 10-17 17-11 6 6 0 16-5 23-12 17-26 31-51 29" fill="none" stroke="#d9793f" stroke-width="15" stroke-linecap="round"/>
+    <path d="M60 104c12-25 34-37 66-34 25 2 41 16 43 34 2 16-11 26-31 27H83c-20 0-31-10-23-27Z" fill="#e99352"/>
+    <path d="M81 79c11 9 23 10 34 2m4-8c11 10 23 11 34 3" fill="none" stroke="#c96d39" stroke-width="8" stroke-linecap="round"/>
+    <path d="M76 117v21m29-21v22m35-22v21m22-27v27" fill="none" stroke="#f3c08a" stroke-width="13" stroke-linecap="round"/>
+    <path d="M69 139h14m15 0h14m18 0h15m9 0h14" fill="none" stroke="#b96d43" stroke-width="4" stroke-linecap="round"/>
+    <path d="M43 69 47 37l24 19m6 12 21-29 4 37" fill="#e99352" stroke="#c96d39" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="68" cy="76" rx="34" ry="31" fill="#f1a35f"/>
+    <path d="M47 61c9 5 16 5 24 0m5 0c8 5 15 5 23 0" fill="none" stroke="#c96d39" stroke-width="6" stroke-linecap="round"/>
+    <path class="eye-open" d="M54 76a4 5 0 1 0 0 10 4 5 0 0 0 0-10m27 0a4 5 0 1 0 0 10 4 5 0 0 0 0-10" fill="#49352c"/>
+    <path class="eye-closed" d="M49 82q5 5 10 0m17 0q5 5 10 0" fill="none" stroke="#49352c" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="m67 88 4 3 4-3q-4-4-8 0Z" fill="#bf705c"/>
+    <path d="M71 91q-1 6-6 5m6-5q1 6 6 5M43 88l17 3m-18 2 16 1m36-6-17 3m18 2-16 1" fill="none" stroke="#805744" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-pose="sit" class="cat-pose pose-sit">
+    <path class="cat-tail" d="M140 112c30 7 47-7 45-23-1-11-12-14-19-7-5 5-2 13 3 15" fill="none" stroke="#d9793f" stroke-width="15" stroke-linecap="round"/>
+    <ellipse cx="112" cy="109" rx="42" ry="34" fill="#e99352"/>
+    <path d="M93 119v19m38-19v19" fill="none" stroke="#f3c08a" stroke-width="14" stroke-linecap="round"/>
+    <path d="M85 139h19m18 0h19" fill="none" stroke="#b96d43" stroke-width="4" stroke-linecap="round"/>
+    <path d="M74 62 77 32l22 18m10 11 20-30 5 34" fill="#e99352" stroke="#c96d39" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="103" cy="73" rx="36" ry="33" fill="#f1a35f"/>
+    <path d="M81 57c8 5 16 5 23 0m7 0c8 5 15 5 23 0" fill="none" stroke="#c96d39" stroke-width="6" stroke-linecap="round"/>
+    <path class="eye-open" d="M88 73a4 5 0 1 0 0 10 4 5 0 0 0 0-10m27 0a4 5 0 1 0 0 10 4 5 0 0 0 0-10" fill="#49352c"/>
+    <path class="eye-closed" d="M83 79q5 5 10 0m17 0q5 5 10 0" fill="none" stroke="#49352c" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="m101 85 4 3 4-3q-4-4-8 0Z" fill="#bf705c"/>
+    <path d="M105 88q-1 6-6 5m6-5q1 6 6 5M77 85l17 3m-18 2 16 1m36-6-17 3m18 2-16 1" fill="none" stroke="#805744" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <g data-pose="sleep" class="cat-pose pose-sleep">
+    <path class="cat-tail" d="M152 113c25 15 48 0 40-17-5-11-18-8-19 1" fill="none" stroke="#d9793f" stroke-width="15" stroke-linecap="round"/>
+    <ellipse cx="112" cy="111" rx="57" ry="30" fill="#e99352"/>
+    <path d="M80 125h23m20 0h25" fill="none" stroke="#f3c08a" stroke-width="13" stroke-linecap="round"/>
+    <path d="M54 80 59 51l22 15m5 14 20-28 4 32" fill="#e99352" stroke="#c96d39" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="83" cy="89" rx="34" ry="30" fill="#f1a35f"/>
+    <path d="M62 75c8 5 15 5 23 0m6 0c8 5 15 5 22 0" fill="none" stroke="#c96d39" stroke-width="6" stroke-linecap="round"/>
+    <path class="eye-open" d="M69 88a4 5 0 1 0 0 10 4 5 0 0 0 0-10m26 0a4 5 0 1 0 0 10 4 5 0 0 0 0-10" fill="#49352c"/>
+    <path class="eye-closed" d="M64 94q5 5 10 0m16 0q5 5 10 0" fill="none" stroke="#49352c" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="m82 100 4 3 4-3q-4-4-8 0Z" fill="#bf705c"/>
+    <path d="M86 103q-1 6-6 5m6-5q1 6 6 5M56 96l18 3m-18 2 17 1m37-6-17 3m18 2-17 1" fill="none" stroke="#805744" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M154 64h12m-7-6 7 6-7 6" fill="none" stroke="#ba8d68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

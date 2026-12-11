@@ -1,0 +1,63 @@
+{
+  "coins": 160,
+  "growth": 50,
+  "level": 2,
+  "inventory": {
+    "fish": 1,
+    "yarn": 0,
+    "flower": 5,
+    "can": 0,
+    "shell": 0
+  },
+  "collection": [
+    "orange",
+    "tuxedo",
+    "gray"
+  ],
+  "friendship_points": 3,
+  "travel": null,
+  "postcards": [
+    {
+      "cat_name": "小墨",
+      "place": "貝殼小鎮",
+      "date": "2026/11/26 23:10",
+      "message": "又遇見 小墨 了！轉換成 1 點友情點數。",
+      "new_cat": false
+    },
+    {
+      "cat_name": "橘橘",
+      "place": "貝殼小鎮",
+      "date": "2026/11/26 20:34",
+      "message": "又遇見 橘橘 了！轉換成 1 點友情點數。",
+      "new_cat": false
+    },
+    {
+      "cat_name": "灰灰",
+      "place": "貝殼小鎮",
+      "date": "2026/11/21 23:06",
+      "message": "第一次遇見 灰灰！已加入貓咪圖鑑。",
+      "new_cat": true
+    },
+    {
+      "cat_name": "小墨",
+      "place": "棉花糖海灘",
+      "date": "2026/11/21 22:46",
+      "message": "又遇見 小墨 了！轉換成 1 點友情點數。",
+      "new_cat": false
+    },
+    {
+      "cat_name": "小墨",
+      "place": "棉花糖海灘",
+      "date": "2026/11/21 20:45",
+      "message": "第一次遇見 小墨！已加入貓咪圖鑑。",
+      "new_cat": true
+    }
+  ],
+  "last_seen": "2026-11-26T15:10:04.930295+00:00",
+  "active_cats": [
+    "orange",
+    "gray",
+    "tuxedo"
+  ],
+  "last_checkin": "2026-11-26"
+}

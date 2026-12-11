@@ -1,0 +1,187 @@
+{
+  "coins": 164,
+  "growth": 0,
+  "level": 1,
+  "inventory": {
+    "fish": 2,
+    "yarn": 0,
+    "flower": 3,
+    "can": 0,
+    "shell": 0
+  },
+  "collection": [
+    "tuxedo",
+    "gray",
+    "siamese"
+  ],
+  "active_cats": [
+    "tuxedo"
+  ],
+  "friendship_points": 2,
+  "travel": null,
+  "postcards": [
+    {
+      "cat_name": "可可",
+      "cat_id": "siamese",
+      "place": "貝殼小鎮",
+      "place_id": "shell_town",
+      "date": "2026/12/09 00:42",
+      "message": "第一次遇見 可可！已加入貓咪圖鑑。",
+      "new_cat": true
+    },
+    {
+      "cat_name": "灰灰",
+      "cat_id": "gray",
+      "place": "霧藍星光燈塔",
+      "place_id": "misty_blue_lighthouse",
+      "date": "2026/12/09 00:33",
+      "message": "又遇見 灰灰 了！轉換成 1 點友情點數。",
+      "new_cat": false
+    },
+    {
+      "cat_name": "灰灰",
+      "cat_id": "gray",
+      "place": "鼠尾草森林樹屋",
+      "place_id": "sage_forest_teahouse",
+      "date": "2026/12/09 00:29",
+      "message": "第一次遇見 灰灰！已加入貓咪圖鑑。",
+      "new_cat": true
+    },
+    {
+      "cat_name": "小墨",
+      "cat_id": "tuxedo",
+      "place": "貝殼小鎮",
+      "place_id": "shell_town",
+      "date": "2026/12/09 00:27",
+      "message": "又遇見 小墨 了！轉換成 1 點友情點數。",
+      "new_cat": false
+    }
+  ],
+  "last_seen": "2026-12-09T14:50:21.278288+00:00",
+  "initial_choice_confirmed": true,
+  "selected_care_cat": "tuxedo",
+  "cat_profiles": {
+    "tuxedo": {
+      "growth": 27,
+      "level": 3,
+      "intimacy": 19,
+      "evolution_unlocked": true,
+      "form": "evolved"
+    },
+    "gray": {
+      "growth": 5,
+      "level": 1,
+      "intimacy": 2,
+      "evolution_unlocked": false,
+      "form": "normal"
+    },
+    "siamese": {
+      "growth": 0,
+      "level": 1,
+      "intimacy": 0,
+      "evolution_unlocked": false,
+      "form": "normal"
+    }
+  },
+  "scene_assignments": {
+    "tuxedo": "living_room",
+    "gray": "living_room",
+    "siamese": "living_room"
+  },
+  "daily_interactions": {
+    "date": "2026-12-09",
+    "cats": {
+      "tuxedo": {
+        "pet": {
+          "count": 6,
+          "cooldown_until": "2026-12-08T16:38:11.947782+00:00"
+        },
+        "wand": {
+          "count": 0,
+          "cooldown_until": null
+        },
+        "combo": {
+          "count": 1,
+          "last_valid_at": "2026-12-08T16:38:08.947788+00:00"
+        }
+      },
+      "gray": {
+        "pet": {
+          "count": 1,
+          "cooldown_until": "2026-12-08T16:38:00.628617+00:00"
+        },
+        "wand": {
+          "count": 0,
+          "cooldown_until": null
+        },
+        "combo": {
+          "count": 1,
+          "last_valid_at": "2026-12-08T16:37:57.628624+00:00"
+        }
+      },
+      "siamese": {
+        "pet": {
+          "count": 0,
+          "cooldown_until": null
+        },
+        "wand": {
+          "count": 0,
+          "cooldown_until": null
+        },
+        "combo": {
+          "count": 0,
+          "last_valid_at": null
+        }
+      }
+    },
+    "minigame_count": 1
+  },
+  "garden_walk": {
+    "date": "2026-12-09",
+    "cats": {
+      "tuxedo": {
+        "count": 1,
+        "cooldown_until": "2026-12-08T16:27:50.264483+00:00"
+      }
+    }
+  },
+  "daily_tasks": {
+    "date": "2026-12-09",
+    "progress": {
+      "garden": 1,
+      "pet": 7,
+      "feed": 1
+    },
+    "claimed": {
+      "feed": true
+    }
+  },
+  "schema_version": 4,
+  "checkin_week": {
+    "week_start": "2026-12-07",
+    "dates": [
+      "2026-12-09"
+    ],
+    "weekly_reward_claimed": false,
+    "weekly_reward": null
+  },
+  "last_travel_result": {
+    "legacy": false,
+    "travel_cat_id": "gray",
+    "travel_cat_name": "灰灰",
+    "place": "貝殼小鎮",
+    "place_id": "shell_town",
+    "returned_at": "2026-12-09T00:42:29.455802+08:00",
+    "encounter_cat_id": "siamese",
+    "encounter_cat_name": "可可",
+    "is_new": true,
+    "coins": 10,
+    "rewards": {
+      "fish": 1,
+      "flower": 1
+    },
+    "friendship_points": 0,
+    "message": "第一次遇見 可可！已加入貓咪圖鑑。"
+  },
+  "last_checkin": "2026-12-09"
+}

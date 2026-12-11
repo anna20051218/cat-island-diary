@@ -1,0 +1,1501 @@
+{
+  "phase": "before-v4-real-browser-reproduction",
+  "viewport": "1440x900",
+  "scenes": {
+    "living_room": [
+      [
+        {
+          "id": "orange",
+          "x": 677.397216796875,
+          "y": 686.0992431640625,
+          "pose": "walk",
+          "source": "orange_evo_walk_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 1050.209716796875,
+          "y": 692.849609375,
+          "pose": "walk",
+          "source": "gray_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 758.1861572265625,
+          "y": 692.65771484375,
+          "pose": "walk",
+          "source": "orange_evo_walk_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 967.9329223632812,
+          "y": 686.149169921875,
+          "pose": "walk",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 835.3262939453125,
+          "y": 690.5347900390625,
+          "pose": "walk",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 891.073974609375,
+          "y": 693.502197265625,
+          "pose": "walk",
+          "source": "gray_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 918.282958984375,
+          "y": 690.7132568359375,
+          "pose": "walk",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 878.90625,
+          "y": 696.3157348632812,
+          "pose": "idle",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 1000.521728515625,
+          "y": 686.2534790039062,
+          "pose": "walk",
+          "source": "orange_evo_walk_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 878.90625,
+          "y": 695.3854370117188,
+          "pose": "idle",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 1035.078125,
+          "y": 696.35595703125,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 847.8283081054688,
+          "y": 693.2125854492188,
+          "pose": "walk",
+          "source": "gray_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 1035.078125,
+          "y": 695.44384765625,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 765.7476806640625,
+          "y": 686.9304809570312,
+          "pose": "walk",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 1035.078125,
+          "y": 694.8981323242188,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 689.4113159179688,
+          "y": 689.7786254882812,
+          "pose": "walk",
+          "source": "gray_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 1035.078125,
+          "y": 695.2504272460938,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 604.6119384765625,
+          "y": 692.2657470703125,
+          "pose": "walk",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 1035.078125,
+          "y": 696.1742553710938,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 525.68408203125,
+          "y": 690.431396484375,
+          "pose": "walk",
+          "source": "gray_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 956.357177734375,
+          "y": 691.0189208984375,
+          "pose": "walk",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 450.0102844238281,
+          "y": 691.2212524414062,
+          "pose": "walk",
+          "source": "gray_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 872.6527099609375,
+          "y": 691.799560546875,
+          "pose": "walk",
+          "source": "orange_evo_walk_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 373.2237548828125,
+          "y": 686.8325805664062,
+          "pose": "walk",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 784.8247680664062,
+          "y": 687.6989135742188,
+          "pose": "walk",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 297.41729736328125,
+          "y": 692.653564453125,
+          "pose": "walk",
+          "source": "gray_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 731.109375,
+          "y": 696.5215454101562,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 241.4375,
+          "y": 696.5480346679688,
+          "pose": "idle",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 731.109375,
+          "y": 695.8213500976562,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 241.4375,
+          "y": 695.9464721679688,
+          "pose": "idle",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 731.109375,
+          "y": 694.9954833984375,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 241.4375,
+          "y": 695.0579833984375,
+          "pose": "idle",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 731.109375,
+          "y": 694.9820556640625,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 286.71392822265625,
+          "y": 690.5916137695312,
+          "pose": "walk",
+          "source": "gray_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 705.7237548828125,
+          "y": 692.8460693359375,
+          "pose": "walk",
+          "source": "orange_evo_walk_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 371.4797668457031,
+          "y": 690.4722900390625,
+          "pose": "walk",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 624.0703125,
+          "y": 686.1022338867188,
+          "pose": "walk",
+          "source": "orange_evo_walk_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 455.8224792480469,
+          "y": 686.3020629882812,
+          "pose": "walk",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 550.8079833984375,
+          "y": 693.7088012695312,
+          "pose": "walk",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 541.8755493164062,
+          "y": 693.6454467773438,
+          "pose": "walk",
+          "source": "gray_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 471.27191162109375,
+          "y": 690.1395263671875,
+          "pose": "walk",
+          "source": "orange_evo_walk_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 590.140625,
+          "y": 696.492431640625,
+          "pose": "idle",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 397.50274658203125,
+          "y": 693.5108032226562,
+          "pose": "walk",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 590.140625,
+          "y": 695.757568359375,
+          "pose": "idle",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 320.9013671875,
+          "y": 686.1484375,
+          "pose": "walk",
+          "source": "orange_evo_walk_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 590.140625,
+          "y": 694.9954223632812,
+          "pose": "idle",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 247.25991821289062,
+          "y": 692.857666015625,
+          "pose": "walk",
+          "source": "orange_evo_walk_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 590.140625,
+          "y": 694.9820556640625,
+          "pose": "idle",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 170.53314208984375,
+          "y": 690.1134033203125,
+          "pose": "walk",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 590.140625,
+          "y": 695.7252197265625,
+          "pose": "idle",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 116.859375,
+          "y": 696.542724609375,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 639.4005126953125,
+          "y": 691.4765625,
+          "pose": "walk",
+          "source": "gray_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 116.859375,
+          "y": 695.9465942382812,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 698.3146362304688,
+          "y": 690.86328125,
+          "pose": "walk",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 116.859375,
+          "y": 695.075927734375,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 758.51904296875,
+          "y": 689.5474853515625,
+          "pose": "walk",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 116.859375,
+          "y": 694.9378051757812,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 818.6148071289062,
+          "y": 686.5625,
+          "pose": "walk",
+          "source": "gray_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 116.859375,
+          "y": 695.5974731445312,
+          "pose": "idle",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 867.546875,
+          "y": 696.5480346679688,
+          "pose": "idle",
+          "source": "gray.png"
+        }
+      ],
+      [
+        {
+          "id": "orange",
+          "x": 169.94369506835938,
+          "y": 690.1800537109375,
+          "pose": "walk",
+          "source": "orange_evo_normalized.png"
+        },
+        {
+          "id": "gray",
+          "x": 867.546875,
+          "y": 695.9769897460938,
+          "pose": "idle",
+          "source": "gray.png"
+        }
+      ]
+    ],
+    "bedroom": [
+      [
+        {
+          "id": "tuxedo",
+          "x": 468.0625,
+          "y": 696.5625,
+          "pose": "idle",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 969.015625,
+          "y": 696.5625,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 494.9124450683594,
+          "y": 687.4146728515625,
+          "pose": "walk",
+          "source": "tuxedo_evo_walk_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 927.122802734375,
+          "y": 690.9383544921875,
+          "pose": "walk",
+          "source": "flower_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 587.9342651367188,
+          "y": 688.9235229492188,
+          "pose": "walk",
+          "source": "tuxedo_evo_walk_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 847.1197509765625,
+          "y": 689.3367919921875,
+          "pose": "walk",
+          "source": "flower_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 679.9680786132812,
+          "y": 691.1014404296875,
+          "pose": "walk",
+          "source": "tuxedo_evo_walk_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 765.5751342773438,
+          "y": 687.16064453125,
+          "pose": "walk",
+          "source": "flower_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 708.890625,
+          "y": 696.374755859375,
+          "pose": "idle",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 686.1466064453125,
+          "y": 692.2700805664062,
+          "pose": "walk",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 708.890625,
+          "y": 695.5042724609375,
+          "pose": "idle",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 678.203125,
+          "y": 696.2719116210938,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 708.890625,
+          "y": 694.907958984375,
+          "pose": "idle",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 678.203125,
+          "y": 695.3571166992188,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 641.1064453125,
+          "y": 690.6547241210938,
+          "pose": "walk",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 674.694091796875,
+          "y": 686.0992431640625,
+          "pose": "walk",
+          "source": "flower_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 561.77587890625,
+          "y": 691.7972412109375,
+          "pose": "walk",
+          "source": "tuxedo_evo_walk_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 763.1165771484375,
+          "y": 694.1038818359375,
+          "pose": "walk",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 480.8710632324219,
+          "y": 687.6975708007812,
+          "pose": "walk",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 804.71875,
+          "y": 696.4552001953125,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 395.1839904785156,
+          "y": 687.0435180664062,
+          "pose": "walk",
+          "source": "tuxedo_evo_walk_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 804.71875,
+          "y": 695.5977172851562,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 316.35491943359375,
+          "y": 692.3959350585938,
+          "pose": "walk",
+          "source": "tuxedo_evo_walk_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 804.71875,
+          "y": 694.9290771484375,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 300.46875,
+          "y": 696.315673828125,
+          "pose": "idle",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 801.2097778320312,
+          "y": 686.0992431640625,
+          "pose": "walk",
+          "source": "flower_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 300.46875,
+          "y": 695.357177734375,
+          "pose": "idle",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 711.3939208984375,
+          "y": 693.9842529296875,
+          "pose": "walk",
+          "source": "flower_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 300.46875,
+          "y": 694.8897094726562,
+          "pose": "idle",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 620.7138671875,
+          "y": 690.125,
+          "pose": "walk",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 300.46875,
+          "y": 695.2506103515625,
+          "pose": "idle",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 545.859375,
+          "y": 696.5609130859375,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 330.5553283691406,
+          "y": 693.9491577148438,
+          "pose": "walk",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 545.859375,
+          "y": 696.12109375,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 406.5361328125,
+          "y": 686.211669921875,
+          "pose": "walk",
+          "source": "tuxedo_evo_walk_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 545.859375,
+          "y": 695.201904296875,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 487.99322509765625,
+          "y": 692.2991333007812,
+          "pose": "walk",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 545.859375,
+          "y": 694.8944702148438,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 564.5081787109375,
+          "y": 690.2638549804688,
+          "pose": "walk",
+          "source": "tuxedo_evo_walk_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 545.859375,
+          "y": 695.4140625,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 645.466064453125,
+          "y": 692.7944946289062,
+          "pose": "walk",
+          "source": "tuxedo_evo_walk_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 519.4419555664062,
+          "y": 694.2802124023438,
+          "pose": "walk",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 725.3585205078125,
+          "y": 687.2816772460938,
+          "pose": "walk",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 451.364501953125,
+          "y": 686.2122192382812,
+          "pose": "walk",
+          "source": "flower_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 805.0518798828125,
+          "y": 689.1337890625,
+          "pose": "walk",
+          "source": "tuxedo_evo_walk_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 391.1477355957031,
+          "y": 692.2950439453125,
+          "pose": "walk",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 880.6664428710938,
+          "y": 690.6514892578125,
+          "pose": "walk",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 327.94403076171875,
+          "y": 690.1397705078125,
+          "pose": "walk",
+          "source": "flower_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 960.5277099609375,
+          "y": 691.799560546875,
+          "pose": "walk",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 267.85650634765625,
+          "y": 693.5037841796875,
+          "pose": "walk",
+          "source": "flower_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 1044.638427734375,
+          "y": 689.5337524414062,
+          "pose": "walk",
+          "source": "tuxedo_evo_walk_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 260.203125,
+          "y": 696.2488403320312,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 1099.328125,
+          "y": 696.5294799804688,
+          "pose": "idle",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 260.203125,
+          "y": 695.32958984375,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 1099.328125,
+          "y": 695.8844604492188,
+          "pose": "idle",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 260.203125,
+          "y": 694.8885498046875,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 1099.328125,
+          "y": 695.041015625,
+          "pose": "idle",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 260.203125,
+          "y": 695.2760620117188,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 1069.893798828125,
+          "y": 692.8416748046875,
+          "pose": "walk",
+          "source": "tuxedo_evo_walk_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 260.203125,
+          "y": 696.19970703125,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ],
+      [
+        {
+          "id": "tuxedo",
+          "x": 978.1516723632812,
+          "y": 686.1491088867188,
+          "pose": "walk",
+          "source": "tuxedo_evo_normalized.png"
+        },
+        {
+          "id": "calico",
+          "x": 235.6875,
+          "y": 696.542724609375,
+          "pose": "idle",
+          "source": "calico.png"
+        }
+      ]
+    ],
+    "garden": [
+      [
+        {
+          "id": "siamese",
+          "x": 52.140625,
+          "y": 696.5625,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 611.734375,
+          "y": 696.5625,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 52.140625,
+          "y": 696.2246704101562,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 587.789794921875,
+          "y": 693.94921875,
+          "pose": "walk",
+          "source": "star_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 102.6429443359375,
+          "y": 690.114013671875,
+          "pose": "walk",
+          "source": "siamese_evo_walk_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 526.1329345703125,
+          "y": 686.1024169921875,
+          "pose": "walk",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 175.2652587890625,
+          "y": 693.8010864257812,
+          "pose": "walk",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 468.7103271484375,
+          "y": 693.6995239257812,
+          "pose": "walk",
+          "source": "star_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 242.17739868164062,
+          "y": 686.2521362304688,
+          "pose": "walk",
+          "source": "siamese_evo_walk_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 405.0219421386719,
+          "y": 690.1395263671875,
+          "pose": "walk",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 295.796875,
+          "y": 696.552490234375,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 349.61614990234375,
+          "y": 694.2593994140625,
+          "pose": "walk",
+          "source": "star_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 295.796875,
+          "y": 696.0067138671875,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 285.7920227050781,
+          "y": 686.1484985351562,
+          "pose": "walk",
+          "source": "star_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 295.796875,
+          "y": 695.1143798828125,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 227.97837829589844,
+          "y": 692.8569946289062,
+          "pose": "walk",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 328.8951416015625,
+          "y": 692.8448486328125,
+          "pose": "walk",
+          "source": "siamese_evo_walk_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 164.6959228515625,
+          "y": 690.2032470703125,
+          "pose": "walk",
+          "source": "star_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 412.734375,
+          "y": 696.5625,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 106.34635925292969,
+          "y": 693.0776977539062,
+          "pose": "walk",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 412.734375,
+          "y": 696.1744995117188,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 43.64311599731445,
+          "y": 686.55517578125,
+          "pose": "walk",
+          "source": "star_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 412.734375,
+          "y": 695.2506713867188,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 40.203125,
+          "y": 696.294189453125,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 412.734375,
+          "y": 694.8897094726562,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 40.203125,
+          "y": 695.3853759765625,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 373.3948059082031,
+          "y": 690.3399047851562,
+          "pose": "walk",
+          "source": "siamese_evo_walk_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 40.203125,
+          "y": 694.8917236328125,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 340.015625,
+          "y": 696.5127563476562,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 40.203125,
+          "y": 695.2257690429688,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 340.015625,
+          "y": 695.8214111328125,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 40.203125,
+          "y": 696.1478881835938,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 340.015625,
+          "y": 695.0098266601562,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 43.09375,
+          "y": 696.5480346679688,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 340.015625,
+          "y": 694.9581298828125,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 43.09375,
+          "y": 696.0067749023438,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 340.015625,
+          "y": 695.6930541992188,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 43.09375,
+          "y": 695.1144409179688,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 367.86602783203125,
+          "y": 692.8499145507812,
+          "pose": "walk",
+          "source": "siamese_evo_walk_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 43.09375,
+          "y": 694.9140625,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 450.9062805175781,
+          "y": 686.35498046875,
+          "pose": "walk",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 43.09375,
+          "y": 695.504150390625,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 542.0272216796875,
+          "y": 693.5023803710938,
+          "pose": "walk",
+          "source": "siamese_evo_walk_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 63.4554443359375,
+          "y": 689.1272583007812,
+          "pose": "walk",
+          "source": "star_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 567.703125,
+          "y": 696.3748779296875,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 150.39144897460938,
+          "y": 687.2857666015625,
+          "pose": "walk",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 567.703125,
+          "y": 695.5042114257812,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 239.20578002929688,
+          "y": 692.146484375,
+          "pose": "walk",
+          "source": "star_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 567.703125,
+          "y": 694.9141235351562,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 322.99298095703125,
+          "y": 690.7908325195312,
+          "pose": "walk",
+          "source": "star_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 567.703125,
+          "y": 695.1142578125,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 335.765625,
+          "y": 696.2719116210938,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 567.703125,
+          "y": 696.0065307617188,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 335.765625,
+          "y": 695.3572998046875,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 558.8658447265625,
+          "y": 686.1766967773438,
+          "pose": "walk",
+          "source": "siamese_evo_walk_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 335.765625,
+          "y": 694.8917236328125,
+          "pose": "idle",
+          "source": "star.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 478.32568359375,
+          "y": 692.5691528320312,
+          "pose": "walk",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 310.5685729980469,
+          "y": 692.8485717773438,
+          "pose": "walk",
+          "source": "star_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 392.6247253417969,
+          "y": 690.2325439453125,
+          "pose": "walk",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 244.60482788085938,
+          "y": 686.1492309570312,
+          "pose": "walk",
+          "source": "star_walk.png"
+        }
+      ],
+      [
+        {
+          "id": "siamese",
+          "x": 370.90625,
+          "y": 696.42578125,
+          "pose": "idle",
+          "source": "siamese_evo_normalized.png"
+        },
+        {
+          "id": "star",
+          "x": 186.07357788085938,
+          "y": 693.5016479492188,
+          "pose": "walk",
+          "source": "star.png"
+        }
+      ]
+    ]
+  },
+  "console_errors": []
+}

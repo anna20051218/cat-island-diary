@@ -1,0 +1,239 @@
+{
+  "coins": 179,
+  "growth": 32,
+  "level": 1,
+  "inventory": {
+    "fish": 1,
+    "yarn": 0,
+    "flower": 6,
+    "can": 0,
+    "shell": 0
+  },
+  "collection": [
+    "tuxedo",
+    "gray",
+    "siamese",
+    "orange"
+  ],
+  "active_cats": [
+    "tuxedo"
+  ],
+  "friendship_points": 5,
+  "travel": null,
+  "postcards": [
+    {
+      "cat_name": "可可",
+      "cat_id": "siamese",
+      "place": "貝殼小鎮",
+      "place_id": "shell_town",
+      "date": "2026/12/09 23:20",
+      "message": "又遇見 可可 了！轉換成 1 點友情點數。",
+      "new_cat": false
+    },
+    {
+      "cat_name": "可可",
+      "cat_id": "siamese",
+      "place": "霧藍星光燈塔",
+      "place_id": "misty_blue_lighthouse",
+      "date": "2026/12/09 23:19",
+      "message": "又遇見 可可 了！轉換成 1 點友情點數。",
+      "new_cat": false
+    },
+    {
+      "cat_name": "小墨",
+      "cat_id": "tuxedo",
+      "place": "棉花糖海灘",
+      "place_id": "marshmallow_beach",
+      "date": "2026/12/09 23:18",
+      "message": "又遇見 小墨 了！轉換成 1 點友情點數。",
+      "new_cat": false
+    },
+    {
+      "cat_name": "橘橘",
+      "cat_id": "orange",
+      "place": "櫻粉花見山丘",
+      "place_id": "sakura_hill",
+      "date": "2026/12/09 23:16",
+      "message": "第一次遇見 橘橘！已加入貓咪圖鑑。",
+      "new_cat": true
+    },
+    {
+      "cat_name": "可可",
+      "cat_id": "siamese",
+      "place": "貝殼小鎮",
+      "place_id": "shell_town",
+      "date": "2026/12/09 00:42",
+      "message": "第一次遇見 可可！已加入貓咪圖鑑。",
+      "new_cat": true
+    },
+    {
+      "cat_name": "灰灰",
+      "cat_id": "gray",
+      "place": "霧藍星光燈塔",
+      "place_id": "misty_blue_lighthouse",
+      "date": "2026/12/09 00:33",
+      "message": "又遇見 灰灰 了！轉換成 1 點友情點數。",
+      "new_cat": false
+    },
+    {
+      "cat_name": "灰灰",
+      "cat_id": "gray",
+      "place": "鼠尾草森林樹屋",
+      "place_id": "sage_forest_teahouse",
+      "date": "2026/12/09 00:29",
+      "message": "第一次遇見 灰灰！已加入貓咪圖鑑。",
+      "new_cat": true
+    },
+    {
+      "cat_name": "小墨",
+      "cat_id": "tuxedo",
+      "place": "貝殼小鎮",
+      "place_id": "shell_town",
+      "date": "2026/12/09 00:27",
+      "message": "又遇見 小墨 了！轉換成 1 點友情點數。",
+      "new_cat": false
+    }
+  ],
+  "last_seen": "2026-12-11T09:57:17.146184+00:00",
+  "initial_choice_confirmed": true,
+  "selected_care_cat": "orange",
+  "cat_profiles": {
+    "tuxedo": {
+      "growth": 92,
+      "level": 3,
+      "intimacy": 34,
+      "evolution_unlocked": true,
+      "form": "evolved"
+    },
+    "gray": {
+      "growth": 9,
+      "level": 1,
+      "intimacy": 6,
+      "evolution_unlocked": false,
+      "form": "normal"
+    },
+    "siamese": {
+      "growth": 35,
+      "level": 3,
+      "intimacy": 11,
+      "evolution_unlocked": true,
+      "form": "evolved"
+    },
+    "orange": {
+      "growth": 32,
+      "level": 1,
+      "intimacy": 12,
+      "evolution_unlocked": false,
+      "form": "normal"
+    }
+  },
+  "scene_assignments": {
+    "tuxedo": "living_room",
+    "gray": "living_room",
+    "siamese": "living_room",
+    "orange": "living_room"
+  },
+  "daily_interactions": {
+    "date": "2026-12-11",
+    "cats": {
+      "tuxedo": {
+        "pet": {
+          "count": 6,
+          "cooldown_until": "2026-12-11T09:55:10.900815+00:00"
+        },
+        "wand": {
+          "count": 4,
+          "cooldown_until": "2026-12-11T09:54:54.494300+00:00"
+        },
+        "combo": {
+          "count": 1,
+          "last_valid_at": "2026-12-11T09:55:07.900821+00:00"
+        }
+      },
+      "gray": {
+        "pet": {
+          "count": 2,
+          "cooldown_until": "2026-12-11T09:55:19.136266+00:00"
+        },
+        "wand": {
+          "count": 0,
+          "cooldown_until": null
+        },
+        "combo": {
+          "count": 2,
+          "last_valid_at": "2026-12-11T09:55:16.136271+00:00"
+        }
+      },
+      "siamese": {
+        "pet": {
+          "count": 4,
+          "cooldown_until": "2026-12-11T09:55:17.077687+00:00"
+        },
+        "wand": {
+          "count": 1,
+          "cooldown_until": "2026-12-11T09:53:50.485466+00:00"
+        },
+        "combo": {
+          "count": 0,
+          "last_valid_at": null
+        }
+      },
+      "orange": {
+        "pet": {
+          "count": 6,
+          "cooldown_until": "2026-12-11T09:55:22.272788+00:00"
+        },
+        "wand": {
+          "count": 0,
+          "cooldown_until": null
+        },
+        "combo": {
+          "count": 0,
+          "last_valid_at": null
+        }
+      }
+    },
+    "minigame_count": 0
+  },
+  "garden_walk": {
+    "date": "2026-12-11",
+    "cats": {}
+  },
+  "daily_tasks": {
+    "date": "2026-12-11",
+    "progress": {
+      "wand": 5,
+      "pet": 18
+    },
+    "claimed": {}
+  },
+  "schema_version": 4,
+  "checkin_week": {
+    "week_start": "2026-12-07",
+    "dates": [
+      "2026-12-09"
+    ],
+    "weekly_reward_claimed": false,
+    "weekly_reward": null
+  },
+  "last_travel_result": {
+    "legacy": false,
+    "travel_cat_id": "tuxedo",
+    "travel_cat_name": "小墨",
+    "place": "貝殼小鎮",
+    "place_id": "shell_town",
+    "returned_at": "2026-12-09T23:20:49.026328+08:00",
+    "encounter_cat_id": "siamese",
+    "encounter_cat_name": "可可",
+    "is_new": false,
+    "coins": 15,
+    "rewards": {
+      "fish": 1,
+      "flower": 1,
+      "shell": 1
+    },
+    "friendship_points": 1,
+    "message": "又遇見 可可 了！轉換成 1 點友情點數。"
+  },
+  "last_checkin": "2026-12-09"
+}

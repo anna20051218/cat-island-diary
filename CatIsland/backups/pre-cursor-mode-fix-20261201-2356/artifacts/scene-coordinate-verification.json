@@ -1,0 +1,77 @@
+[
+  {
+    "scene": "living_room",
+    "cat_ids": [
+      "orange",
+      "tuxedo"
+    ],
+    "before_percent": [
+      17.7434,
+      49.6471
+    ],
+    "after_percent": [
+      35.5654,
+      36.28
+    ]
+  },
+  {
+    "scene": "bedroom",
+    "cat_ids": [
+      "calico",
+      "gray"
+    ],
+    "before_percent": [
+      77.5039,
+      21.6676
+    ],
+    "after_percent": [
+      72.4377,
+      34.8067
+    ]
+  },
+  {
+    "scene": "garden",
+    "cat_ids": [
+      "siamese",
+      "star"
+    ],
+    "before_percent": [
+      27.1233,
+      46.449
+    ],
+    "after_percent": [
+      38.8544,
+      37.3117
+    ]
+  },
+  {
+    "scene": "living_room",
+    "cat_ids": [
+      "orange",
+      "tuxedo"
+    ],
+    "before_percent": [
+      34.8642,
+      13.9108
+    ],
+    "after_percent": [
+      44.7432,
+      23.2958
+    ]
+  },
+  {
+    "scene": "garden",
+    "cat_ids": [
+      "siamese",
+      "star"
+    ],
+    "before_percent": [
+      44.7242,
+      21.6705
+    ],
+    "after_percent": [
+      32.7492,
+      13.8011
+    ]
+  }
+]

@@ -1,0 +1,4848 @@
+{
+  "phase": "after-v4-real-browser-acceptance",
+  "desktop": {
+    "living_room": {
+      "samples": [
+        [
+          {
+            "id": "orange",
+            "x": 791.8125,
+            "y": 635.7396240234375,
+            "width": 300,
+            "height": 167.489501953125,
+            "left": 62.9882,
+            "bottom": 10.7559,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 716.203125,
+            "y": 686.8177490234375,
+            "width": 300,
+            "height": 167.489501953125,
+            "left": 57.3713,
+            "bottom": 5.08084,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 777.7728271484375,
+            "y": 629.4039916992188,
+            "width": 305.329345703125,
+            "height": 177.18524169921875,
+            "left": 62.1427,
+            "bottom": 10.5323,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 685.2467041015625,
+            "y": 681.2963256835938,
+            "width": 305.725341796875,
+            "height": 177.9263916015625,
+            "left": 55.2836,
+            "bottom": 5.07274,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 721.2329711914062,
+            "y": 640.1935424804688,
+            "width": 304.72161865234375,
+            "height": 176.05230712890625,
+            "left": 57.9204,
+            "bottom": 9.41562,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 635.9512939453125,
+            "y": 678.8388671875,
+            "width": 305.191162109375,
+            "height": 176.9271240234375,
+            "left": 51.6012,
+            "bottom": 5.05845,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 662.1248779296875,
+            "y": 652.7583618164062,
+            "width": 305.468994140625,
+            "height": 177.4464111328125,
+            "left": 53.5561,
+            "bottom": 8.26142,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 584.5135498046875,
+            "y": 678.4652099609375,
+            "width": 305.597900390625,
+            "height": 177.68756103515625,
+            "left": 47.7949,
+            "bottom": 5.04368,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 610.625,
+            "y": 667.8125,
+            "width": 300,
+            "height": 167.4375,
+            "left": 49.527,
+            "bottom": 7.19584,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 535.0816650390625,
+            "y": 681.9373168945312,
+            "width": 305.336669921875,
+            "height": 177.19891357421875,
+            "left": 44.1124,
+            "bottom": 5.02939,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 610.625,
+            "y": 667.398193359375,
+            "width": 300,
+            "height": 168.26611328125,
+            "left": 49.527,
+            "bottom": 7.19584,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 483.78350830078125,
+            "y": 681.980224609375,
+            "width": 305.4642333984375,
+            "height": 177.4373779296875,
+            "left": 40.3062,
+            "bottom": 5.01461,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 610.625,
+            "y": 666.5006713867188,
+            "width": 300,
+            "height": 170.06109619140625,
+            "left": 49.527,
+            "bottom": 7.19584,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 434.20147705078125,
+            "y": 679.0103149414062,
+            "width": 305.4720458984375,
+            "height": 177.4520263671875,
+            "left": 36.6229,
+            "bottom": 5.00032,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 623.6732177734375,
+            "y": 661.7030639648438,
+            "width": 304.559814453125,
+            "height": 175.751708984375,
+            "left": 50.666,
+            "bottom": 7.04726,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 383.05657958984375,
+            "y": 679.33203125,
+            "width": 305.3243408203125,
+            "height": 177.17584228515625,
+            "left": 32.8174,
+            "bottom": 4.98555,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 680.7353515625,
+            "y": 665.610595703125,
+            "width": 305.46673583984375,
+            "height": 177.44207763671875,
+            "left": 54.9385,
+            "bottom": 6.48996,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 333.33795166015625,
+            "y": 682.2799072265625,
+            "width": 305.6053466796875,
+            "height": 177.7015380859375,
+            "left": 29.1342,
+            "bottom": 4.97126,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 740.5103759765625,
+            "y": 674.3585205078125,
+            "width": 304.7293701171875,
+            "height": 176.06671142578125,
+            "left": 59.3528,
+            "bottom": 5.91416,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 282.3327331542969,
+            "y": 682.6954345703125,
+            "width": 305.1782531738281,
+            "height": 176.90301513671875,
+            "left": 25.3287,
+            "bottom": 4.95649,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 747.890625,
+            "y": 679.4906005859375,
+            "width": 300,
+            "height": 168.018798828125,
+            "left": 59.7249,
+            "bottom": 5.86562,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 232.46376037597656,
+            "y": 679.2261962890625,
+            "width": 305.728759765625,
+            "height": 177.932861328125,
+            "left": 21.6447,
+            "bottom": 4.94219,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 775.2715454101562,
+            "y": 666.3020629882812,
+            "width": 304.20697021484375,
+            "height": 175.0975341796875,
+            "left": 61.9154,
+            "bottom": 6.84705,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 212.03125,
+            "y": 688.07470703125,
+            "width": 300,
+            "height": 167.6005859375,
+            "left": 19.9136,
+            "bottom": 4.93548,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 802.0625,
+            "y": 663.4395141601562,
+            "width": 300,
+            "height": 167.65216064453125,
+            "left": 63.7493,
+            "bottom": 7.66869,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 212.03125,
+            "y": 687.3190307617188,
+            "width": 300,
+            "height": 169.11187744140625,
+            "left": 19.9136,
+            "bottom": 4.93548,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 802.0625,
+            "y": 662.677734375,
+            "width": 300,
+            "height": 169.17578125,
+            "left": 63.7493,
+            "bottom": 7.66869,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 240.0675048828125,
+            "y": 680.5909423828125,
+            "width": 306.646240234375,
+            "height": 179.66009521484375,
+            "left": 22.2437,
+            "bottom": 5.08427,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 768.82470703125,
+            "y": 656.3948364257812,
+            "width": 305.0380859375,
+            "height": 176.64154052734375,
+            "left": 61.4673,
+            "bottom": 7.88726,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 291.1982116699219,
+            "y": 678.6121826171875,
+            "width": 303.4472961425781,
+            "height": 173.69561767578125,
+            "left": 25.9236,
+            "bottom": 5.31926,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 709.2183227539062,
+            "y": 649.5610961914062,
+            "width": 305.1883544921875,
+            "height": 176.92181396484375,
+            "left": 57.0444,
+            "bottom": 8.31087,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 340.81903076171875,
+            "y": 672.5958862304688,
+            "width": 306.5806884765625,
+            "height": 179.5362548828125,
+            "left": 29.7264,
+            "bottom": 5.5621,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 651.7606811523438,
+            "y": 646.2444458007812,
+            "width": 304.8848876953125,
+            "height": 176.35614013671875,
+            "left": 52.7645,
+            "bottom": 8.72079,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 391.81854248046875,
+            "y": 676.0982666015625,
+            "width": 303.6441650390625,
+            "height": 174.05810546875,
+            "left": 33.4062,
+            "bottom": 5.79709,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 593.6297607421875,
+            "y": 644.6140747070312,
+            "width": 305.959228515625,
+            "height": 178.36529541015625,
+            "left": 48.4854,
+            "bottom": 9.13063,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 440.126708984375,
+            "y": 672.4401245117188,
+            "width": 306.05908203125,
+            "height": 178.5531005859375,
+            "left": 37.0854,
+            "bottom": 6.03203,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 534.7175903320312,
+            "y": 641.5982055664062,
+            "width": 304.7210693359375,
+            "height": 176.0513916015625,
+            "left": 44.0625,
+            "bottom": 9.55424,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 447.46875,
+            "y": 677.7559814453125,
+            "width": 300,
+            "height": 168.113037109375,
+            "left": 37.4055,
+            "bottom": 6.05247,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 474.8101501464844,
+            "y": 634.211669921875,
+            "width": 305.4734191894531,
+            "height": 177.4547119140625,
+            "left": 39.6405,
+            "bottom": 9.97777,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 456.7516174316406,
+            "y": 670.4536743164062,
+            "width": 304.5592956542969,
+            "height": 175.75079345703125,
+            "left": 38.2642,
+            "bottom": 6.07576,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 417.677490234375,
+            "y": 631.6509399414062,
+            "width": 304.55126953125,
+            "height": 175.73590087890625,
+            "left": 35.3606,
+            "bottom": 10.3877,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 505.8601989746094,
+            "y": 668.438232421875,
+            "width": 305.4671325683594,
+            "height": 177.44281005859375,
+            "left": 41.9469,
+            "bottom": 6.17565,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 359.2598571777344,
+            "y": 629.4791870117188,
+            "width": 306.1677551269531,
+            "height": 178.7576904296875,
+            "left": 31.0806,
+            "bottom": 10.7976,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 555.4373168945312,
+            "y": 670.63330078125,
+            "width": 305.4691162109375,
+            "height": 177.44659423828125,
+            "left": 45.6295,
+            "bottom": 6.27553,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 300.62213134765625,
+            "y": 626.8159790039062,
+            "width": 304.3807373046875,
+            "height": 175.41961669921875,
+            "left": 26.6578,
+            "bottom": 11.2212,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 606.724853515625,
+            "y": 669.7843017578125,
+            "width": 305.33154296875,
+            "height": 177.18939208984375,
+            "left": 49.4351,
+            "bottom": 6.37874,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 242.07086181640625,
+            "y": 618.3623657226562,
+            "width": 306.2645263671875,
+            "height": 178.9398193359375,
+            "left": 22.3787,
+            "bottom": 11.6311,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 656.15185546875,
+            "y": 665.5531616210938,
+            "width": 305.6025390625,
+            "height": 177.6964111328125,
+            "left": 53.117,
+            "bottom": 6.4786,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 207.6875,
+            "y": 625.4434204101562,
+            "width": 300,
+            "height": 167.5194091796875,
+            "left": 19.5913,
+            "bottom": 11.898,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 706.3250732421875,
+            "y": 666.138916015625,
+            "width": 304.38116455078125,
+            "height": 175.42034912109375,
+            "left": 56.7997,
+            "bottom": 6.57848,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 207.6875,
+            "y": 624.7749633789062,
+            "width": 300,
+            "height": 168.8563232421875,
+            "left": 19.5913,
+            "bottom": 11.898,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 756.8695068359375,
+            "y": 666.80908203125,
+            "width": 305.729736328125,
+            "height": 177.9346923828125,
+            "left": 60.6046,
+            "bottom": 6.68168,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 207.6875,
+            "y": 623.962890625,
+            "width": 300,
+            "height": 170.48046875,
+            "left": 19.5913,
+            "bottom": 11.898,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 807.197021484375,
+            "y": 666.884765625,
+            "width": 304.19970703125,
+            "height": 175.08428955078125,
+            "left": 64.2872,
+            "bottom": 6.78156,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 187.08746337890625,
+            "y": 634.2158813476562,
+            "width": 300.9813232421875,
+            "height": 169.2021484375,
+            "left": 18.0968,
+            "bottom": 10.6386,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 857.592041015625,
+            "y": 661.595947265625,
+            "width": 305.84716796875,
+            "height": 178.15521240234375,
+            "left": 68.0928,
+            "bottom": 6.88478,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 133.7890625,
+            "y": 654.6959838867188,
+            "width": 307.015625,
+            "height": 180.35943603515625,
+            "left": 14.3611,
+            "bottom": 7.4906,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 908.07177734375,
+            "y": 662.9295654296875,
+            "width": 304.0126953125,
+            "height": 174.7381591796875,
+            "left": 71.7747,
+            "bottom": 6.98464,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 112.046875,
+            "y": 679.296630859375,
+            "width": 300,
+            "height": 167.62548828125,
+            "left": 12.4851,
+            "bottom": 5.90971,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 958.3157958984375,
+            "y": 663.0027465820312,
+            "width": 305.962158203125,
+            "height": 178.37103271484375,
+            "left": 75.5804,
+            "bottom": 7.08786,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 112.046875,
+            "y": 678.5534057617188,
+            "width": 300,
+            "height": 169.11187744140625,
+            "left": 12.4851,
+            "bottom": 5.90971,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 1008.962158203125,
+            "y": 663.4671020507812,
+            "width": 303.82568359375,
+            "height": 174.392822265625,
+            "left": 79.263,
+            "bottom": 7.18774,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ]
+      ],
+      "metrics": {
+        "gray": {
+          "start": {
+            "x": 716.203125,
+            "y": 686.8177490234375
+          },
+          "end": {
+            "x": 1008.962158203125,
+            "y": 663.4671020507812
+          },
+          "path_px": 1310.95,
+          "x_range_px": 796.93,
+          "y_range_px": 26.48,
+          "max_stationary_samples": 2,
+          "walk_frames": 9,
+          "walk_sources": [
+            "gray_walk.png"
+          ],
+          "form": "normal"
+        },
+        "orange": {
+          "start": {
+            "x": 791.8125,
+            "y": 635.7396240234375
+          },
+          "end": {
+            "x": 112.046875,
+            "y": 678.5534057617188
+          },
+          "path_px": 1099.61,
+          "x_range_px": 690.02,
+          "y_range_px": 61.13,
+          "max_stationary_samples": 3,
+          "walk_frames": 8,
+          "walk_sources": [
+            "orange_evo_walk_normalized.png"
+          ],
+          "form": "evolved"
+        }
+      }
+    },
+    "bedroom": {
+      "samples": [
+        [
+          {
+            "id": "tuxedo",
+            "x": 774.7208862304688,
+            "y": 805.5195922851562,
+            "width": 299.71441650390625,
+            "height": 13.0858154296875,
+            "left": 61.7082,
+            "bottom": 9.32788,
+            "pose": "walk",
+            "source": ""
+          },
+          {
+            "id": "calico",
+            "x": 377.9284973144531,
+            "y": 632.8336181640625,
+            "width": 307.0180358886719,
+            "height": 180.364013671875,
+            "left": 32.4996,
+            "bottom": 9.91892,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 826.096435546875,
+            "y": 633.0269775390625,
+            "width": 304.02587890625,
+            "height": 174.7626953125,
+            "left": 65.6851,
+            "bottom": 10.557,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 324.0775146484375,
+            "y": 642.2210693359375,
+            "width": 303.032470703125,
+            "height": 172.93359375,
+            "left": 28.3508,
+            "bottom": 9.60469,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 877.0006103515625,
+            "y": 621.142578125,
+            "width": 305.842529296875,
+            "height": 178.14617919921875,
+            "left": 69.5341,
+            "bottom": 11.7466,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 268.3729248046875,
+            "y": 642.831298828125,
+            "width": 306.347900390625,
+            "height": 179.09698486328125,
+            "left": 24.3353,
+            "bottom": 9.30057,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 925.578125,
+            "y": 617.4183349609375,
+            "width": 300,
+            "height": 167.444580078125,
+            "left": 72.9263,
+            "bottom": 12.7951,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 214.08055114746094,
+            "y": 645.83984375,
+            "width": 303.2451171875,
+            "height": 173.323974609375,
+            "left": 20.1865,
+            "bottom": 8.98635,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 925.578125,
+            "y": 616.952880859375,
+            "width": 300,
+            "height": 168.37548828125,
+            "left": 72.9263,
+            "bottom": 12.7951,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 183.078125,
+            "y": 653.3027954101562,
+            "width": 300,
+            "height": 167.5194091796875,
+            "left": 17.7629,
+            "bottom": 8.80279,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 947.975341796875,
+            "y": 619.060302734375,
+            "width": 303.23681640625,
+            "height": 173.3084716796875,
+            "left": 74.7102,
+            "bottom": 12.1636,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 183.078125,
+            "y": 652.6343994140625,
+            "width": 300,
+            "height": 168.856201171875,
+            "left": 17.7629,
+            "bottom": 8.80279,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 997.7237548828125,
+            "y": 625.2025756835938,
+            "width": 306.708740234375,
+            "height": 179.7783203125,
+            "left": 78.5349,
+            "bottom": 10.8096,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 183.078125,
+            "y": 651.822265625,
+            "width": 300,
+            "height": 170.48046875,
+            "left": 17.7629,
+            "bottom": 8.80279,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 1051.5863037109375,
+            "y": 643.2037353515625,
+            "width": 301.921142578125,
+            "height": 170.90460205078125,
+            "left": 82.3596,
+            "bottom": 9.45561,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 185.07171630859375,
+            "y": 642.5573120117188,
+            "width": 306.7628173828125,
+            "height": 179.880615234375,
+            "left": 18.162,
+            "bottom": 8.87493,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 1078.90625,
+            "y": 653.609130859375,
+            "width": 300,
+            "height": 167.62548828125,
+            "left": 84.3179,
+            "bottom": 8.76237,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 242.55868530273438,
+            "y": 640.6468505859375,
+            "width": 302.8200988769531,
+            "height": 172.54443359375,
+            "left": 22.287,
+            "bottom": 9.62039,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 1078.90625,
+            "y": 652.8660888671875,
+            "width": 300,
+            "height": 169.111572265625,
+            "left": 84.3179,
+            "bottom": 8.76237,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 294.28094482421875,
+            "y": 633.1700439453125,
+            "width": 306.8131103515625,
+            "height": 179.97576904296875,
+            "left": 26.2778,
+            "bottom": 10.3416,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 1078.90625,
+            "y": 652.1103515625,
+            "width": 300,
+            "height": 170.623046875,
+            "left": 84.3179,
+            "bottom": 8.76237,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 351.91961669921875,
+            "y": 629.1521606445312,
+            "width": 302.5982666015625,
+            "height": 172.138671875,
+            "left": 30.4028,
+            "bottom": 11.0871,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 1034.930908203125,
+            "y": 646.5166015625,
+            "width": 306.85693359375,
+            "height": 180.05865478515625,
+            "left": 81.3055,
+            "bottom": 8.85487,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 390.40625,
+            "y": 628.2638549804688,
+            "width": 300,
+            "height": 167.50347900390625,
+            "left": 33.1655,
+            "bottom": 11.5864,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 984.858154296875,
+            "y": 649.0343627929688,
+            "width": 301.22119140625,
+            "height": 169.63555908203125,
+            "left": 77.3751,
+            "bottom": 8.97556,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 390.40625,
+            "y": 627.64990234375,
+            "width": 300,
+            "height": 168.7314453125,
+            "left": 33.1655,
+            "bottom": 11.5864,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 927.3650512695312,
+            "y": 640.36181640625,
+            "width": 306.89495849609375,
+            "height": 180.1307373046875,
+            "left": 73.3151,
+            "bottom": 9.10023,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 390.40625,
+            "y": 626.7923583984375,
+            "width": 300,
+            "height": 170.446533203125,
+            "left": 33.1655,
+            "bottom": 11.5864,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 877.4338989257812,
+            "y": 646.4320068359375,
+            "width": 300.97601318359375,
+            "height": 169.1925048828125,
+            "left": 69.3855,
+            "bottom": 9.2209,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 440.7034606933594,
+            "y": 631.6597900390625,
+            "width": 303.0306091308594,
+            "height": 172.93011474609375,
+            "left": 37.015,
+            "bottom": 10.7792,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 819.8013305664062,
+            "y": 642.0480346679688,
+            "width": 306.92864990234375,
+            "height": 180.194580078125,
+            "left": 65.3255,
+            "bottom": 9.34557,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 494.24029541015625,
+            "y": 637.067138671875,
+            "width": 306.7069091796875,
+            "height": 179.77484130859375,
+            "left": 41.1289,
+            "bottom": 9.91663,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 770.0299682617188,
+            "y": 644.9253540039062,
+            "width": 300.72125244140625,
+            "height": 168.7332763671875,
+            "left": 61.3967,
+            "bottom": 9.46621,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 549.547119140625,
+            "y": 644.9752807617188,
+            "width": 303.24951171875,
+            "height": 173.33184814453125,
+            "left": 45.1099,
+            "bottom": 9.08194,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 712.2559814453125,
+            "y": 635.8629150390625,
+            "width": 306.956787109375,
+            "height": 180.248046875,
+            "left": 57.3359,
+            "bottom": 9.5909,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 603.239990234375,
+            "y": 648.5941772460938,
+            "width": 306.64501953125,
+            "height": 179.6578369140625,
+            "left": 49.2246,
+            "bottom": 8.21919,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 662.6040649414062,
+            "y": 642.6100463867188,
+            "width": 300.47943115234375,
+            "height": 168.29803466796875,
+            "left": 53.4063,
+            "bottom": 9.71157,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 658.4307250976562,
+            "y": 661.9398193359375,
+            "width": 303.4510498046875,
+            "height": 173.7025146484375,
+            "left": 53.2063,
+            "bottom": 7.38432,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 606.4454956054688,
+            "y": 637.6166381835938,
+            "width": 307.0152587890625,
+            "height": 180.35882568359375,
+            "left": 49.4767,
+            "bottom": 9.83223,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 710.6697998046875,
+            "y": 667.7183227539062,
+            "width": 306.160400390625,
+            "height": 178.74383544921875,
+            "left": 57.188,
+            "bottom": 6.54946,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 555.1787719726562,
+            "y": 640.8060302734375,
+            "width": 300.2362060546875,
+            "height": 167.86114501953125,
+            "left": 45.4159,
+            "bottom": 9.95693,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 767.3010864257812,
+            "y": 675.0579833984375,
+            "width": 303.64788818359375,
+            "height": 174.0648193359375,
+            "left": 61.3027,
+            "bottom": 5.68671,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 498.9025573730469,
+            "y": 631.4249877929688,
+            "width": 307.0073547363281,
+            "height": 180.34381103515625,
+            "left": 41.4871,
+            "bottom": 10.0776,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 790.40625,
+            "y": 684.2534790039062,
+            "width": 300,
+            "height": 167.6805419921875,
+            "left": 62.8841,
+            "bottom": 5.35513,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 447.7423400878906,
+            "y": 638.740478515625,
+            "width": 300.0153503417969,
+            "height": 167.4649658203125,
+            "left": 37.4263,
+            "bottom": 10.2023,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 790.40625,
+            "y": 683.4418334960938,
+            "width": 300,
+            "height": 169.30377197265625,
+            "left": 62.8841,
+            "bottom": 5.35513,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 391.36199951171875,
+            "y": 633.2081298828125,
+            "width": 306.9947509765625,
+            "height": 180.3199462890625,
+            "left": 33.4967,
+            "bottom": 10.3229,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 740.8573608398438,
+            "y": 665.1597900390625,
+            "width": 305.59771728515625,
+            "height": 177.68731689453125,
+            "left": 59.4102,
+            "bottom": 6.87436,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 341.24481201171875,
+            "y": 634.8374633789062,
+            "width": 301.47918701171875,
+            "height": 170.1024169921875,
+            "left": 29.568,
+            "bottom": 10.4436,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 689.5274658203125,
+            "y": 650.7523803710938,
+            "width": 304.382568359375,
+            "height": 175.4228515625,
+            "left": 55.5519,
+            "bottom": 8.56169,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 283.8401794433594,
+            "y": 627.0422973632812,
+            "width": 306.9758605957031,
+            "height": 180.2841796875,
+            "left": 25.5079,
+            "bottom": 10.5682,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 635.1824951171875,
+            "y": 630.9605102539062,
+            "width": 305.728759765625,
+            "height": 177.93292236328125,
+            "left": 51.5647,
+            "bottom": 10.3054,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 233.56591796875,
+            "y": 633.3045654296875,
+            "width": 301.7119140625,
+            "height": 170.5244140625,
+            "left": 21.5776,
+            "bottom": 10.6889,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 583.990478515625,
+            "y": 617.6163940429688,
+            "width": 304.20654296875,
+            "height": 175.09698486328125,
+            "left": 47.7049,
+            "bottom": 11.9934,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 178.1520538330078,
+            "y": 628.9868774414062,
+            "width": 306.75836181640625,
+            "height": 179.8721923828125,
+            "left": 17.648,
+            "bottom": 10.8096,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 582.8125,
+            "y": 623.3580322265625,
+            "width": 300,
+            "height": 168.065185546875,
+            "left": 47.4611,
+            "bottom": 12.1,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 125.91634368896484,
+            "y": 629.8587036132812,
+            "width": 301.94854736328125,
+            "height": 170.954345703125,
+            "left": 13.588,
+            "bottom": 10.9343,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 574.0692138671875,
+            "y": 614.47412109375,
+            "width": 306.955322265625,
+            "height": 180.2452392578125,
+            "left": 47.0689,
+            "bottom": 11.9674,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 124.296875,
+            "y": 633.7957153320312,
+            "width": 300,
+            "height": 168.0648193359375,
+            "left": 13.3957,
+            "bottom": 10.9402,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 524.5225219726562,
+            "y": 634.2271118164062,
+            "width": 300.4862060546875,
+            "height": 168.31011962890625,
+            "left": 43.1481,
+            "bottom": 10.6413,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 124.296875,
+            "y": 632.87646484375,
+            "width": 300,
+            "height": 169.9033203125,
+            "left": 13.3957,
+            "bottom": 10.9402,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 466.7295227050781,
+            "y": 642.703125,
+            "width": 306.9784851074219,
+            "height": 180.2890625,
+            "left": 39.0955,
+            "bottom": 9.27054,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ]
+      ],
+      "metrics": {
+        "calico": {
+          "start": {
+            "x": 377.9284973144531,
+            "y": 632.8336181640625
+          },
+          "end": {
+            "x": 466.7295227050781,
+            "y": 642.703125
+          },
+          "path_px": 1168.21,
+          "x_range_px": 607.33,
+          "y_range_px": 69.78,
+          "max_stationary_samples": 3,
+          "walk_frames": 11,
+          "walk_sources": [
+            "flower_walk.png"
+          ],
+          "form": "normal"
+        },
+        "tuxedo": {
+          "start": {
+            "x": 774.7208862304688,
+            "y": 805.5195922851562
+          },
+          "end": {
+            "x": 124.296875,
+            "y": 632.87646484375
+          },
+          "path_px": 1405.61,
+          "x_range_px": 954.61,
+          "y_range_px": 188.57,
+          "max_stationary_samples": 3,
+          "walk_frames": 9,
+          "walk_sources": [
+            "tuxedo_evo_walk_normalized.png"
+          ],
+          "form": "normal"
+        }
+      }
+    },
+    "garden": {
+      "samples": [
+        [
+          {
+            "id": "siamese",
+            "x": 182.03125,
+            "y": 686.046875,
+            "width": 300,
+            "height": 167.4375,
+            "left": 17.6848,
+            "bottom": 5.16907,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 559.944091796875,
+            "y": 581.4586181640625,
+            "width": 307.01806640625,
+            "height": 180.364013671875,
+            "left": 46.022,
+            "bottom": 15.6281,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 182.03125,
+            "y": 685.6587524414062,
+            "width": 300,
+            "height": 168.2137451171875,
+            "left": 17.6848,
+            "bottom": 5.16907,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 535.258056640625,
+            "y": 613.97998046875,
+            "width": 300.73388671875,
+            "height": 168.75592041015625,
+            "left": 43.955,
+            "bottom": 12.9041,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 182.03125,
+            "y": 684.7606811523438,
+            "width": 300,
+            "height": 170.0098876953125,
+            "left": 17.6848,
+            "bottom": 5.16907,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 505.2395935058594,
+            "y": 633.752197265625,
+            "width": 306.9270324707031,
+            "height": 180.19158935546875,
+            "left": 41.9552,
+            "bottom": 10.2685,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 176.615966796875,
+            "y": 674.442626953125,
+            "width": 306.95556640625,
+            "height": 180.24560546875,
+            "left": 17.5404,
+            "bottom": 5.30445,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 505.84375,
+            "y": 642.425048828125,
+            "width": 300,
+            "height": 167.93115234375,
+            "left": 41.7427,
+            "bottom": 9.98839,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 149.07455444335938,
+            "y": 661.9258422851562,
+            "width": 301.69464111328125,
+            "height": 170.4931640625,
+            "left": 15.2999,
+            "bottom": 7.40505,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 505.84375,
+            "y": 641.5237426757812,
+            "width": 300,
+            "height": 169.73382568359375,
+            "left": 41.7427,
+            "bottom": 9.98839,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 117.26068878173828,
+            "y": 641.2030029296875,
+            "width": 306.9786376953125,
+            "height": 180.289306640625,
+            "left": 13.1323,
+            "bottom": 9.43736,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 483.87176513671875,
+            "y": 631.5825805664062,
+            "width": 305.0377197265625,
+            "height": 176.640869140625,
+            "left": 40.2972,
+            "bottom": 10.6443,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 91.4574966430664,
+            "y": 627.1935424804688,
+            "width": 300.24127197265625,
+            "height": 167.87017822265625,
+            "left": 10.9642,
+            "bottom": 11.4701,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 449.12469482421875,
+            "y": 617.3495483398438,
+            "width": 305.8443603515625,
+            "height": 178.14971923828125,
+            "left": 37.7461,
+            "bottom": 11.8019,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 57.9083137512207,
+            "y": 600.0018310546875,
+            "width": 306.995849609375,
+            "height": 180.322021484375,
+            "left": 8.72376,
+            "bottom": 13.5707,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 414.1202392578125,
+            "y": 607.760498046875,
+            "width": 304.884521484375,
+            "height": 176.35546875,
+            "left": 35.1097,
+            "bottom": 12.9982,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 38.625,
+            "y": 596.146240234375,
+            "width": 300,
+            "height": 167.45751953125,
+            "left": 7.031,
+            "bottom": 15.1577,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 379.2563171386719,
+            "y": 599.3972778320312,
+            "width": 305.9560852050781,
+            "height": 178.359619140625,
+            "left": 32.5586,
+            "bottom": 14.1558,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 38.625,
+            "y": 595.6005859375,
+            "width": 300,
+            "height": 168.548828125,
+            "left": 7.031,
+            "bottom": 15.1577,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 350.4375,
+            "y": 595.5296630859375,
+            "width": 300,
+            "height": 167.440673828125,
+            "left": 30.1971,
+            "bottom": 15.2273,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 53.74151611328125,
+            "y": 592.0692749023438,
+            "width": 304.2044677734375,
+            "height": 175.09295654296875,
+            "left": 8.30975,
+            "bottom": 15.0947,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 350.4375,
+            "y": 595.0900268554688,
+            "width": 300,
+            "height": 168.3199462890625,
+            "left": 30.1971,
+            "bottom": 15.2273,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 87.09054565429688,
+            "y": 588.2252197265625,
+            "width": 306.35015869140625,
+            "height": 179.1011962890625,
+            "left": 10.8672,
+            "bottom": 14.9687,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 350.4375,
+            "y": 594.1947631835938,
+            "width": 300,
+            "height": 170.1104736328125,
+            "left": 30.1971,
+            "bottom": 15.2273,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 123.81939697265625,
+            "y": 592.2518920898438,
+            "width": 304.0174560546875,
+            "height": 174.74700927734375,
+            "left": 13.5096,
+            "bottom": 14.8384,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 350.4375,
+            "y": 593.8604125976562,
+            "width": 300,
+            "height": 170.7791748046875,
+            "left": 30.1971,
+            "bottom": 15.2273,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 158.42657470703125,
+            "y": 594.4264526367188,
+            "width": 305.9593505859375,
+            "height": 178.36566162109375,
+            "left": 16.1525,
+            "bottom": 14.7082,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 342.6027526855469,
+            "y": 587.0880126953125,
+            "width": 306.7632141113281,
+            "height": 179.88140869140625,
+            "left": 29.8657,
+            "bottom": 15.0366,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 193.91281127929688,
+            "y": 596.9170532226562,
+            "width": 303.83062744140625,
+            "height": 174.40191650390625,
+            "left": 18.71,
+            "bottom": 14.5821,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 311.6549072265625,
+            "y": 606.13427734375,
+            "width": 301.690185546875,
+            "height": 170.4849853515625,
+            "left": 27.3775,
+            "bottom": 13.6049,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 228.35650634765625,
+            "y": 593.2141723632812,
+            "width": 306.0682373046875,
+            "height": 178.57037353515625,
+            "left": 21.3524,
+            "bottom": 14.4519,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 274.48388671875,
+            "y": 617.1072998046875,
+            "width": 306.8134765625,
+            "height": 179.97650146484375,
+            "left": 24.8068,
+            "bottom": 12.1257,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 263.9961242675781,
+            "y": 597.326171875,
+            "width": 303.6327819824219,
+            "height": 174.0369873046875,
+            "left": 23.9099,
+            "bottom": 14.3258,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 243.68121337890625,
+            "y": 633.422119140625,
+            "width": 301.4500732421875,
+            "height": 170.0496826171875,
+            "left": 22.3186,
+            "bottom": 10.694,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 298.306640625,
+            "y": 598.9009399414062,
+            "width": 306.16796875,
+            "height": 178.75799560546875,
+            "left": 26.5528,
+            "bottom": 14.1956,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 206.3684539794922,
+            "y": 639.3779296875,
+            "width": 306.85687255859375,
+            "height": 180.05859375,
+            "left": 19.7473,
+            "bottom": 9.21453,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 334.0946960449219,
+            "y": 601.7777709960938,
+            "width": 303.4356384277344,
+            "height": 173.67401123046875,
+            "left": 29.1103,
+            "bottom": 14.0695,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 175.68971252441406,
+            "y": 659.1038208007812,
+            "width": 301.21435546875,
+            "height": 169.62310791015625,
+            "left": 17.2592,
+            "bottom": 7.78285,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 366.9084777832031,
+            "y": 597.0701904296875,
+            "width": 306.6518249511719,
+            "height": 179.67059326171875,
+            "left": 31.6673,
+            "bottom": 13.9435,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 139.30819702148438,
+            "y": 668.9490966796875,
+            "width": 307.00860595703125,
+            "height": 180.34619140625,
+            "left": 14.7715,
+            "bottom": 6.35145,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 404.1862487792969,
+            "y": 602.4310913085938,
+            "width": 303.2212829589844,
+            "height": 173.280029296875,
+            "left": 34.3097,
+            "bottom": 13.8133,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 127.640625,
+            "y": 681.1427612304688,
+            "width": 300,
+            "height": 167.6519775390625,
+            "left": 13.6443,
+            "bottom": 5.70287,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 436.87872314453125,
+            "y": 603.1267700195312,
+            "width": 306.7113037109375,
+            "height": 179.783203125,
+            "left": 36.8677,
+            "bottom": 13.6872,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 127.640625,
+            "y": 680.3807373046875,
+            "width": 300,
+            "height": 169.176025390625,
+            "left": 13.6443,
+            "bottom": 5.70287,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 474.2897033691406,
+            "y": 606.6700439453125,
+            "width": 303.0143737792969,
+            "height": 172.900390625,
+            "left": 39.5101,
+            "bottom": 13.557,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 127.640625,
+            "y": 679.645751953125,
+            "width": 300,
+            "height": 170.64599609375,
+            "left": 13.6443,
+            "bottom": 5.70287,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 506.8352966308594,
+            "y": 601.5365600585938,
+            "width": 306.7669372558594,
+            "height": 179.88836669921875,
+            "left": 42.0676,
+            "bottom": 13.4309,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 127.640625,
+            "y": 679.6971435546875,
+            "width": 300,
+            "height": 170.543212890625,
+            "left": 13.6443,
+            "bottom": 5.70287,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 543.807373046875,
+            "y": 608.8654174804688,
+            "width": 301.66656494140625,
+            "height": 170.44219970703125,
+            "left": 44.6246,
+            "bottom": 13.3049,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 139.83078002929688,
+            "y": 675.0592651367188,
+            "width": 301.46343994140625,
+            "height": 170.0738525390625,
+            "left": 14.6039,
+            "bottom": 5.97601,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 576.8103637695312,
+            "y": 607.6676635742188,
+            "width": 306.8167724609375,
+            "height": 179.98272705078125,
+            "left": 47.2675,
+            "bottom": 13.1746,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 173.49545288085938,
+            "y": 661.4461059570312,
+            "width": 306.97784423828125,
+            "height": 180.28790283203125,
+            "left": 17.3103,
+            "bottom": 6.74639,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 610.265625,
+            "y": 614.9827880859375,
+            "width": 300,
+            "height": 167.440673828125,
+            "left": 49.5007,
+            "bottom": 13.0646,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 211.38619995117188,
+            "y": 662.0799560546875,
+            "width": 301.6963195800781,
+            "height": 170.4962158203125,
+            "left": 19.9293,
+            "bottom": 7.49187,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 610.265625,
+            "y": 614.5152587890625,
+            "width": 300,
+            "height": 168.375732421875,
+            "left": 49.5007,
+            "bottom": 13.0646,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 245.19418334960938,
+            "y": 651.7806396484375,
+            "width": 306.9553527832031,
+            "height": 180.2452392578125,
+            "left": 22.6357,
+            "bottom": 8.26225,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 610.265625,
+            "y": 613.6239013671875,
+            "width": 300,
+            "height": 170.158447265625,
+            "left": 49.5007,
+            "bottom": 13.0646,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 282.93963623046875,
+            "y": 647.220703125,
+            "width": 301.9332275390625,
+            "height": 170.92645263671875,
+            "left": 25.2541,
+            "bottom": 9.00758,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 581.002197265625,
+            "y": 614.3013305664062,
+            "width": 306.99560546875,
+            "height": 180.32159423828125,
+            "left": 47.5858,
+            "bottom": 12.4245,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 316.88031005859375,
+            "y": 634.2127075195312,
+            "width": 306.9268798828125,
+            "height": 180.19122314453125,
+            "left": 27.9605,
+            "bottom": 9.77796,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 550.8872680664062,
+            "y": 626.2577514648438,
+            "width": 300.0067138671875,
+            "height": 167.4495849609375,
+            "left": 45.0891,
+            "bottom": 11.5899,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 353.828125,
+            "y": 638.203125,
+            "width": 300,
+            "height": 167.4375,
+            "left": 30.4482,
+            "bottom": 10.4861,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ]
+      ],
+      "metrics": {
+        "siamese": {
+          "start": {
+            "x": 182.03125,
+            "y": 686.046875
+          },
+          "end": {
+            "x": 550.8872680664062,
+            "y": 626.2577514648438
+          },
+          "path_px": 813.01,
+          "x_range_px": 571.64,
+          "y_range_px": 97.82,
+          "max_stationary_samples": 3,
+          "walk_frames": 12,
+          "walk_sources": [
+            "siamese_evo_walk_normalized.png"
+          ],
+          "form": "evolved"
+        },
+        "star": {
+          "start": {
+            "x": 559.944091796875,
+            "y": 581.4586181640625
+          },
+          "end": {
+            "x": 353.828125,
+            "y": 638.203125
+          },
+          "path_px": 735.73,
+          "x_range_px": 432.3,
+          "y_range_px": 99.68,
+          "max_stationary_samples": 4,
+          "walk_frames": 8,
+          "walk_sources": [
+            "star_walk.png"
+          ],
+          "form": "normal"
+        }
+      }
+    },
+    "six_cats_same_scene": {
+      "metrics": {
+        "orange": {
+          "path_px": 1302.09,
+          "walk_frames": 8,
+          "start": [
+            1037.975341796875,
+            630.3804931640625
+          ],
+          "end": [
+            412.4004821777344,
+            652.0643920898438
+          ]
+        },
+        "gray": {
+          "path_px": 979.87,
+          "walk_frames": 11,
+          "start": [
+            508.2878723144531,
+            618.8961181640625
+          ],
+          "end": [
+            724.46875,
+            691.9293212890625
+          ]
+        },
+        "tuxedo": {
+          "path_px": 967.29,
+          "walk_frames": 9,
+          "start": [
+            752.6875,
+            622.125
+          ],
+          "end": [
+            806.7967529296875,
+            672.742919921875
+          ]
+        },
+        "calico": {
+          "path_px": 988.07,
+          "walk_frames": 8,
+          "start": [
+            219.03125,
+            629.703125
+          ],
+          "end": [
+            1047.4375,
+            618.1528930664062
+          ]
+        },
+        "siamese": {
+          "path_px": 1196.23,
+          "walk_frames": 7,
+          "start": [
+            587.375,
+            680.734375
+          ],
+          "end": [
+            477.62872314453125,
+            654.6934204101562
+          ]
+        },
+        "star": {
+          "path_px": 1046.19,
+          "walk_frames": 7,
+          "start": [
+            870.84375,
+            687.859375
+          ],
+          "end": [
+            267.125,
+            693.8175659179688
+          ]
+        }
+      },
+      "start_bottom": [
+        10.19,
+        11.47,
+        12.27,
+        11.43,
+        5.76,
+        4.97
+      ]
+    },
+    "page_panels": [
+      {
+        "panel": "collection",
+        "cats_with_coordinate_change": 6
+      },
+      {
+        "panel": "care",
+        "cats_with_coordinate_change": 6
+      },
+      {
+        "panel": "collection",
+        "cats_with_coordinate_change": 6
+      },
+      {
+        "panel": "care",
+        "cats_with_coordinate_change": 6
+      },
+      {
+        "panel": "collection",
+        "cats_with_coordinate_change": 6
+      }
+    ],
+    "post_travel_path_px": 504.72,
+    "post_reload_path_px": 776.38,
+    "console_errors": []
+  },
+  "mobile": {
+    "viewport": "390x844",
+    "living_room": {
+      "samples": [
+        [
+          {
+            "id": "orange",
+            "x": 176.265625,
+            "y": 688.459228515625,
+            "width": 180,
+            "height": 100.56591796875,
+            "left": 68.2762,
+            "bottom": 6.52193,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 0.142791748046875,
+            "y": 661.629638671875,
+            "width": 182.52691650390625,
+            "height": 105.05462646484375,
+            "left": 23.4399,
+            "bottom": 9.33636,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 176.265625,
+            "y": 687.994140625,
+            "width": 180,
+            "height": 101.49609375,
+            "left": 68.2762,
+            "bottom": 6.52193,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 33.796875,
+            "y": 659.6732788085938,
+            "width": 180,
+            "height": 100.5128173828125,
+            "left": 31.7453,
+            "bottom": 9.93447,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 194.69505310058594,
+            "y": 658.6777954101562,
+            "width": 183.35987854003906,
+            "height": 106.60595703125,
+            "left": 73.4319,
+            "bottom": 9.64337,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 33.796875,
+            "y": 659.2584838867188,
+            "width": 180,
+            "height": 101.3424072265625,
+            "left": 31.7453,
+            "bottom": 9.93447,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 205.546875,
+            "y": 650.05859375,
+            "width": 180,
+            "height": 100.6171875,
+            "left": 75.785,
+            "bottom": 11.068,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 71.927734375,
+            "y": 670.869140625,
+            "width": 184.11328125,
+            "height": 108.02496337890625,
+            "left": 42.0476,
+            "bottom": 8.15767,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 205.546875,
+            "y": 649.5618896484375,
+            "width": 180,
+            "height": 101.610595703125,
+            "left": 75.785,
+            "bottom": 11.068,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 127.39718627929688,
+            "y": 692.277099609375,
+            "width": 181.42437744140625,
+            "height": 103.0283203125,
+            "left": 55.929,
+            "bottom": 5.76357,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 205.546875,
+            "y": 649.1659545898438,
+            "width": 180,
+            "height": 102.4024658203125,
+            "left": 75.785,
+            "bottom": 11.068,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 154.21875,
+            "y": 704.599853515625,
+            "width": 180,
+            "height": 100.56591796875,
+            "left": 62.6213,
+            "bottom": 4.60936,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 188.4009552001953,
+            "y": 649.1327514648438,
+            "width": 181.29185485839844,
+            "height": 102.7867431640625,
+            "left": 71.5538,
+            "bottom": 10.8838,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 154.21875,
+            "y": 704.154052734375,
+            "width": 180,
+            "height": 101.45751953125,
+            "left": 62.6213,
+            "bottom": 4.60936,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 148.90625,
+            "y": 647.4814453125,
+            "width": 184.15625,
+            "height": 108.10638427734375,
+            "left": 61.7911,
+            "bottom": 10.4588,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 177.5216064453125,
+            "y": 676.09765625,
+            "width": 183.988037109375,
+            "height": 107.7879638671875,
+            "left": 69.1079,
+            "bottom": 7.54568,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 111.04708099365234,
+            "y": 655.4083251953125,
+            "width": 181.15582275390625,
+            "height": 102.53924560546875,
+            "left": 51.7023,
+            "bottom": 10.0197,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 220.08387756347656,
+            "y": 635.4735717773438,
+            "width": 181.42601013183594,
+            "height": 103.03131103515625,
+            "left": 79.6943,
+            "bottom": 12.3378,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 71.47586822509766,
+            "y": 658.7169799804688,
+            "width": 184.17324829101562,
+            "height": 108.13861083984375,
+            "left": 41.9415,
+            "bottom": 9.59482,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 224.109375,
+            "y": 635.999267578125,
+            "width": 180,
+            "height": 100.82958984375,
+            "left": 80.541,
+            "bottom": 12.7212,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 35.33844757080078,
+            "y": 664.02783203125,
+            "width": 180.2918701171875,
+            "height": 100.97705078125,
+            "left": 32.1788,
+            "bottom": 9.16987,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 194.87820434570312,
+            "y": 632.8180541992188,
+            "width": 182.52484130859375,
+            "height": 105.05084228515625,
+            "left": 73.371,
+            "bottom": 12.7514,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 3.84375,
+            "y": 669.1346435546875,
+            "width": 180,
+            "height": 100.465087890625,
+            "left": 24.0626,
+            "bottom": 8.81659,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 138.31446838378906,
+            "y": 628.1220703125,
+            "width": 183.80857849121094,
+            "height": 107.44921875,
+            "left": 59.0309,
+            "bottom": 12.8119,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 3.84375,
+            "y": 668.8072509765625,
+            "width": 180,
+            "height": 101.119873046875,
+            "left": 24.0626,
+            "bottom": 8.81659,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 81.21551513671875,
+            "y": 629.5696411132812,
+            "width": 182.4127197265625,
+            "height": 104.84344482421875,
+            "left": 44.2147,
+            "bottom": 12.8744,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 3.84375,
+            "y": 668.2841796875,
+            "width": 180,
+            "height": 102.166015625,
+            "left": 24.0626,
+            "bottom": 8.81659,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 24.570215225219727,
+            "y": 630.6713256835938,
+            "width": 183.85955810546875,
+            "height": 107.54534912109375,
+            "left": 29.8746,
+            "bottom": 12.9349,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 8.337982177734375,
+            "y": 663.160888671875,
+            "width": 183.57403564453125,
+            "height": 107.0076904296875,
+            "left": 25.6769,
+            "bottom": 8.70057,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": -32.42987823486328,
+            "y": 630.8416137695312,
+            "width": 182.29727172851562,
+            "height": 104.630126953125,
+            "left": 15.0584,
+            "bottom": 12.9974,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 46.771728515625,
+            "y": 670.8364868164062,
+            "width": 182.30029296875,
+            "height": 104.6357421875,
+            "left": 35.3663,
+            "bottom": 8.00417,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": -31.390625,
+            "y": 633.6419067382812,
+            "width": 180,
+            "height": 100.8880615234375,
+            "left": 15.0319,
+            "bottom": 12.9975,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 85.14997863769531,
+            "y": 678.458984375,
+            "width": 183.63755798339844,
+            "height": 107.127197265625,
+            "left": 45.3794,
+            "bottom": 7.28451,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": -31.390625,
+            "y": 633.087646484375,
+            "width": 180,
+            "height": 101.99658203125,
+            "left": 15.0319,
+            "bottom": 12.9975,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 123.67303466796875,
+            "y": 684.9854125976562,
+            "width": 182.1851806640625,
+            "height": 104.42340087890625,
+            "left": 55.0688,
+            "bottom": 6.58811,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": -31.390625,
+            "y": 632.8548583984375,
+            "width": 180,
+            "height": 102.462158203125,
+            "left": 15.0319,
+            "bottom": 12.9975,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 160.57205200195312,
+            "y": 686.3258056640625,
+            "width": 183.94964599609375,
+            "height": 107.7154541015625,
+            "left": 64.7563,
+            "bottom": 5.89185,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": -19.34332275390625,
+            "y": 635.9016723632812,
+            "width": 182.1866455078125,
+            "height": 104.42608642578125,
+            "left": 18.4,
+            "bottom": 12.1616,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 199.6165771484375,
+            "y": 695.7588500976562,
+            "width": 181.423095703125,
+            "height": 103.0260009765625,
+            "left": 74.4458,
+            "bottom": 5.19545,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 29.197235107421875,
+            "y": 660.3212280273438,
+            "width": 183.63677978515625,
+            "height": 107.12567138671875,
+            "left": 31.0336,
+            "bottom": 9.02595,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 232.765625,
+            "y": 704.7440185546875,
+            "width": 180,
+            "height": 100.465087890625,
+            "left": 82.7608,
+            "bottom": 4.59783,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 80.78663635253906,
+            "y": 691.698974609375,
+            "width": 182.30174255371094,
+            "height": 104.638427734375,
+            "left": 44.0892,
+            "bottom": 5.78561,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 232.765625,
+            "y": 704.4166259765625,
+            "width": 180,
+            "height": 101.119873046875,
+            "left": 82.7608,
+            "bottom": 4.59783,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 108.6875,
+            "y": 709.05810546875,
+            "width": 180,
+            "height": 100.5244140625,
+            "left": 50.9492,
+            "bottom": 4.08301,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 232.765625,
+            "y": 703.8936157226562,
+            "width": 180,
+            "height": 102.16583251953125,
+            "left": 82.7608,
+            "bottom": 4.59783,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 108.6875,
+            "y": 708.649169921875,
+            "width": 180,
+            "height": 101.34228515625,
+            "left": 50.9492,
+            "bottom": 4.08301,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 208.9749755859375,
+            "y": 690.394775390625,
+            "width": 183.987548828125,
+            "height": 107.78704833984375,
+            "left": 77.1754,
+            "bottom": 5.85116,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 128.86331176757812,
+            "y": 697.804443359375,
+            "width": 180.58587646484375,
+            "height": 101.50677490234375,
+            "left": 56.1969,
+            "bottom": 5.15339,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 175.54434204101562,
+            "y": 672.63037109375,
+            "width": 182.06756591796875,
+            "height": 104.206787109375,
+            "left": 68.3545,
+            "bottom": 7.83053,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 178.22364807128906,
+            "y": 669.5928955078125,
+            "width": 184.2089385986328,
+            "height": 108.206298828125,
+            "left": 69.3164,
+            "bottom": 7.82934,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 140.32321166992188,
+            "y": 653.6251831054688,
+            "width": 183.69732666015625,
+            "height": 107.2396240234375,
+            "left": 59.5336,
+            "bottom": 9.80989,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 231.3360137939453,
+            "y": 652.7600708007812,
+            "width": 180.2967071533203,
+            "height": 100.98577880859375,
+            "left": 82.4358,
+            "bottom": 10.5053,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 120.46875,
+            "y": 650.1941528320312,
+            "width": 180,
+            "height": 100.5023193359375,
+            "left": 53.9679,
+            "bottom": 11.0588,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 252.890625,
+            "y": 645.3731079101562,
+            "width": 180,
+            "height": 100.5819091796875,
+            "left": 87.9239,
+            "bottom": 11.6247,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 120.46875,
+            "y": 649.81201171875,
+            "width": 180,
+            "height": 101.2666015625,
+            "left": 53.9679,
+            "bottom": 11.0588,
+            "pose": "idle",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 252.890625,
+            "y": 644.9160766601562,
+            "width": 180,
+            "height": 101.4959716796875,
+            "left": 87.9239,
+            "bottom": 11.6247,
+            "pose": "idle",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 113.49261474609375,
+            "y": 643.5816650390625,
+            "width": 183.8585205078125,
+            "height": 107.54339599609375,
+            "left": 52.6756,
+            "bottom": 10.971,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 248.92605590820312,
+            "y": 637.7158203125,
+            "width": 184.21038818359375,
+            "height": 108.208984375,
+            "left": 87.4464,
+            "bottom": 11.6074,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 76.75008392333984,
+            "y": 652.205810546875,
+            "width": 181.68731689453125,
+            "height": 103.5089111328125,
+            "left": 42.9759,
+            "bottom": 10.3121,
+            "pose": "walk",
+            "source": "orange_evo_walk_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 195.05836486816406,
+            "y": 647.7568359375,
+            "width": 180.44578552246094,
+            "height": 101.254150390625,
+            "left": 73.1524,
+            "bottom": 11.0896,
+            "pose": "walk",
+            "source": "gray_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "orange",
+            "x": 37.70660400390625,
+            "y": 658.256103515625,
+            "width": 184.0867919921875,
+            "height": 107.974853515625,
+            "left": 33.2723,
+            "bottom": 9.6529,
+            "pose": "walk",
+            "source": "orange_evo_normalized.png"
+          },
+          {
+            "id": "gray",
+            "x": 137.43751525878906,
+            "y": 650.4746704101562,
+            "width": 184.15623474121094,
+            "height": 108.10638427734375,
+            "left": 58.8527,
+            "bottom": 10.5715,
+            "pose": "walk",
+            "source": "gray.png"
+          }
+        ]
+      ],
+      "metrics": {
+        "gray": {
+          "start": {
+            "x": 0.142791748046875,
+            "y": 661.629638671875
+          },
+          "end": {
+            "x": 137.43751525878906,
+            "y": 650.4746704101562
+          },
+          "path_px": 963.32,
+          "x_range_px": 285.32,
+          "y_range_px": 80.94,
+          "max_stationary_samples": 3,
+          "walk_frames": 7,
+          "walk_sources": [
+            "gray_walk.png"
+          ],
+          "form": "normal"
+        },
+        "orange": {
+          "start": {
+            "x": 176.265625,
+            "y": 688.459228515625
+          },
+          "end": {
+            "x": 37.70660400390625,
+            "y": 658.256103515625
+          },
+          "path_px": 703.05,
+          "x_range_px": 228.92,
+          "y_range_px": 61.16,
+          "max_stationary_samples": 3,
+          "walk_frames": 8,
+          "walk_sources": [
+            "orange_evo_walk_normalized.png"
+          ],
+          "form": "evolved"
+        }
+      }
+    },
+    "bedroom": {
+      "samples": [
+        [
+          {
+            "id": "tuxedo",
+            "x": 244.796875,
+            "y": 707.15625,
+            "width": 180,
+            "height": 100.453125,
+            "left": 85.8483,
+            "bottom": 4.3122,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 231.0625,
+            "y": 647.296875,
+            "width": 180,
+            "height": 100.453125,
+            "left": 82.3261,
+            "bottom": 11.4049,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 204.4639892578125,
+            "y": 699.8156127929688,
+            "width": 184.197021484375,
+            "height": 108.18365478515625,
+            "left": 76.045,
+            "bottom": 4.72431,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 231.0625,
+            "y": 647.0794067382812,
+            "width": 180,
+            "height": 100.8880615234375,
+            "left": 82.3261,
+            "bottom": 11.4049,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 152.32327270507812,
+            "y": 696.460205078125,
+            "width": 180.72845458984375,
+            "height": 101.76434326171875,
+            "left": 62.2305,
+            "bottom": 5.30504,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 226.78857421875,
+            "y": 681.8494873046875,
+            "width": 183.3603515625,
+            "height": 106.6068115234375,
+            "left": 81.6589,
+            "bottom": 6.89674,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 98.444580078125,
+            "y": 686.1616821289062,
+            "width": 184.20458984375,
+            "height": 108.197998046875,
+            "left": 48.86,
+            "bottom": 5.86712,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 227.828125,
+            "y": 694.4073486328125,
+            "width": 180,
+            "height": 100.700927734375,
+            "left": 81.4979,
+            "bottom": 5.80879,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 93.78125,
+            "y": 693.2609252929688,
+            "width": 180,
+            "height": 100.7750244140625,
+            "left": 47.124,
+            "bottom": 5.94009,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 227.828125,
+            "y": 693.8780517578125,
+            "width": 180,
+            "height": 101.759521484375,
+            "left": 81.4979,
+            "bottom": 5.80879,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 93.78125,
+            "y": 692.7157592773438,
+            "width": 180,
+            "height": 101.8653564453125,
+            "left": 47.124,
+            "bottom": 5.94009,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 227.828125,
+            "y": 693.535400390625,
+            "width": 180,
+            "height": 102.44482421875,
+            "left": 81.4979,
+            "bottom": 5.80879,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 56.538394927978516,
+            "y": 679.109130859375,
+            "width": 184.2044677734375,
+            "height": 108.19775390625,
+            "left": 38.1149,
+            "bottom": 7.17648,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 208.83816528320312,
+            "y": 691.6793823242188,
+            "width": 181.29241943359375,
+            "height": 102.78778076171875,
+            "left": 76.7916,
+            "bottom": 5.84135,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 46.359375,
+            "y": 679.2080078125,
+            "width": 180,
+            "height": 100.724609375,
+            "left": 34.9648,
+            "bottom": 7.60879,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 163.67555236816406,
+            "y": 685.984619140625,
+            "width": 184.02391052246094,
+            "height": 107.8558349609375,
+            "left": 65.5645,
+            "bottom": 5.91901,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 46.359375,
+            "y": 678.6906127929688,
+            "width": 180,
+            "height": 101.7593994140625,
+            "left": 34.9648,
+            "bottom": 7.60879,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 122.75199127197266,
+            "y": 689.3976440429688,
+            "width": 181.15225219726562,
+            "height": 102.53277587890625,
+            "left": 54.7025,
+            "bottom": 5.99416,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 38.195709228515625,
+            "y": 665.8472290039062,
+            "width": 183.85858154296875,
+            "height": 107.54351806640625,
+            "left": 33.3663,
+            "bottom": 8.33353,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 78.88214874267578,
+            "y": 688.467041015625,
+            "width": 184.1732177734375,
+            "height": 108.13848876953125,
+            "left": 43.8383,
+            "bottom": 6.06931,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 1.904476523399353,
+            "y": 632.23193359375,
+            "width": 181.6910400390625,
+            "height": 103.51568603515625,
+            "left": 23.7832,
+            "bottom": 12.6785,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 38.447513580322266,
+            "y": 689.5744018554688,
+            "width": 180.29248046875,
+            "height": 100.9781494140625,
+            "left": 32.974,
+            "bottom": 6.14447,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 2.703125,
+            "y": 636.2981567382812,
+            "width": 180,
+            "height": 100.8880615234375,
+            "left": 23.7736,
+            "bottom": 12.6829,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": -7.280986785888672,
+            "y": 683.2026977539062,
+            "width": 184.18698120117188,
+            "height": 108.16461181640625,
+            "left": 21.7491,
+            "bottom": 6.22212,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 2.703125,
+            "y": 635.7597045898438,
+            "width": 180,
+            "height": 101.96490478515625,
+            "left": 23.7736,
+            "bottom": 12.6829,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": -39.921875,
+            "y": 690.5117797851562,
+            "width": 180,
+            "height": 100.4608154296875,
+            "left": 12.8418,
+            "bottom": 6.28374,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 43.885711669921875,
+            "y": 640.1039428710938,
+            "width": 183.69732666015625,
+            "height": 107.23956298828125,
+            "left": 34.8076,
+            "bottom": 11.8253,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": -39.921875,
+            "y": 690.1998901367188,
+            "width": 180,
+            "height": 101.0845947265625,
+            "left": 12.8418,
+            "bottom": 6.28374,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 96.34121704101562,
+            "y": 649.522216796875,
+            "width": 182.06756591796875,
+            "height": 104.206787109375,
+            "left": 48.0474,
+            "bottom": 10.7963,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": -6.0695343017578125,
+            "y": 677.7412719726562,
+            "width": 183.35781860351562,
+            "height": 106.60205078125,
+            "left": 21.9522,
+            "bottom": 7.38321,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 147.00564575195312,
+            "y": 653.5665283203125,
+            "width": 183.98870849609375,
+            "height": 107.78924560546875,
+            "left": 61.2846,
+            "bottom": 9.76745,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 35.27876281738281,
+            "y": 667.36474609375,
+            "width": 182.62997436523438,
+            "height": 105.24566650390625,
+            "left": 32.4629,
+            "bottom": 8.65167,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 186.453125,
+            "y": 667.402099609375,
+            "width": 180,
+            "height": 100.49267578125,
+            "left": 70.8882,
+            "bottom": 9.02104,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 42.984375,
+            "y": 668.68505859375,
+            "width": 180,
+            "height": 100.8017578125,
+            "left": 34.1022,
+            "bottom": 8.8495,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 186.453125,
+            "y": 667.0338134765625,
+            "width": 180,
+            "height": 101.229248046875,
+            "left": 70.8882,
+            "bottom": 9.02104,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 62.50392150878906,
+            "y": 669.8342895507812,
+            "width": 182.52340698242188,
+            "height": 105.0482177734375,
+            "left": 39.4303,
+            "bottom": 8.36433,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 186.453125,
+            "y": 666.530029296875,
+            "width": 180,
+            "height": 102.23681640625,
+            "left": 70.8882,
+            "bottom": 9.02104,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 103.43913269042969,
+            "y": 673.85546875,
+            "width": 183.8092498779297,
+            "height": 107.45050048828125,
+            "left": 50.0907,
+            "bottom": 7.39359,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 186.453125,
+            "y": 666.4371337890625,
+            "width": 180,
+            "height": 102.422607421875,
+            "left": 70.8882,
+            "bottom": 9.02104,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 146.01327514648438,
+            "y": 684.853759765625,
+            "width": 181.81719970703125,
+            "height": 103.74688720703125,
+            "left": 60.7511,
+            "bottom": 6.42286,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 149.77545166015625,
+            "y": 668.1398315429688,
+            "width": 184.1365966796875,
+            "height": 108.06915283203125,
+            "left": 62.0126,
+            "bottom": 8.48045,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 187.96124267578125,
+            "y": 694.0935668945312,
+            "width": 183.8587646484375,
+            "height": 107.5438232421875,
+            "left": 71.7675,
+            "bottom": 5.4197,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 99.22470092773438,
+            "y": 674.88037109375,
+            "width": 181.42559814453125,
+            "height": 103.03057861328125,
+            "left": 48.7019,
+            "bottom": 7.66973,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 210.71875,
+            "y": 701.8729248046875,
+            "width": 180,
+            "height": 100.551025390625,
+            "left": 77.1077,
+            "bottom": 4.93342,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 44.24034881591797,
+            "y": 678.153076171875,
+            "width": 184.11306762695312,
+            "height": 108.0245361328125,
+            "left": 34.9494,
+            "bottom": 6.8321,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 210.71875,
+            "y": 701.4196166992188,
+            "width": 180,
+            "height": 101.4576416015625,
+            "left": 77.1077,
+            "bottom": 4.93342,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 15.140625,
+            "y": 689.980224609375,
+            "width": 180,
+            "height": 100.49267578125,
+            "left": 26.9626,
+            "bottom": 6.34564,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 198.3705596923828,
+            "y": 681.6803588867188,
+            "width": 181.29014587402344,
+            "height": 102.78363037109375,
+            "left": 74.1082,
+            "bottom": 7.02648,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 15.140625,
+            "y": 689.6119384765625,
+            "width": 180,
+            "height": 101.229248046875,
+            "left": 26.9626,
+            "bottom": 6.34564,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 173.54676818847656,
+            "y": 641.1217041015625,
+            "width": 184.15647888183594,
+            "height": 108.1068115234375,
+            "left": 68.1091,
+            "bottom": 11.2126,
+            "pose": "walk",
+            "source": "flower_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 18.330429077148438,
+            "y": 681.8887939453125,
+            "width": 184.05789184570312,
+            "height": 107.920166015625,
+            "left": 28.2975,
+            "bottom": 6.39947,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 172.03125,
+            "y": 643.3676147460938,
+            "width": 180,
+            "height": 100.7491455078125,
+            "left": 67.1905,
+            "bottom": 11.8536,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 72.02290344238281,
+            "y": 681.5994873046875,
+            "width": 181.01669311523438,
+            "height": 102.2864990234375,
+            "left": 41.6751,
+            "bottom": 6.93888,
+            "pose": "walk",
+            "source": "tuxedo_evo_walk_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 172.03125,
+            "y": 642.844482421875,
+            "width": 180,
+            "height": 101.79541015625,
+            "left": 67.1905,
+            "bottom": 11.8536,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 106.296875,
+            "y": 682.0170288085938,
+            "width": 180,
+            "height": 100.5128173828125,
+            "left": 50.3351,
+            "bottom": 7.28807,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 193.78305053710938,
+            "y": 645.05078125,
+            "width": 183.43389892578125,
+            "height": 106.74462890625,
+            "left": 73.2085,
+            "bottom": 11.2539,
+            "pose": "walk",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 106.296875,
+            "y": 681.6212158203125,
+            "width": 180,
+            "height": 101.304443359375,
+            "left": 50.3351,
+            "bottom": 7.28807,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 234.640625,
+            "y": 657.015625,
+            "width": 180,
+            "height": 100.453125,
+            "left": 83.2451,
+            "bottom": 10.2538,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 106.296875,
+            "y": 681.1243286132812,
+            "width": 180,
+            "height": 102.29815673828125,
+            "left": 50.3351,
+            "bottom": 7.28807,
+            "pose": "idle",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 234.640625,
+            "y": 656.7827758789062,
+            "width": 180,
+            "height": 100.91888427734375,
+            "left": 83.2451,
+            "bottom": 10.2538,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ],
+        [
+          {
+            "id": "tuxedo",
+            "x": 97.46127319335938,
+            "y": 673.6595458984375,
+            "width": 183.85870361328125,
+            "height": 107.543701171875,
+            "left": 48.5633,
+            "bottom": 7.40866,
+            "pose": "walk",
+            "source": "tuxedo_evo_normalized.png"
+          },
+          {
+            "id": "calico",
+            "x": 234.640625,
+            "y": 656.2439575195312,
+            "width": 180,
+            "height": 101.9964599609375,
+            "left": 83.2451,
+            "bottom": 10.2538,
+            "pose": "idle",
+            "source": "calico.png"
+          }
+        ]
+      ],
+      "metrics": {
+        "calico": {
+          "start": {
+            "x": 231.0625,
+            "y": 647.296875
+          },
+          "end": {
+            "x": 234.640625,
+            "y": 656.2439575195312
+          },
+          "path_px": 716.56,
+          "x_range_px": 274.56,
+          "y_range_px": 60.75,
+          "max_stationary_samples": 3,
+          "walk_frames": 9,
+          "walk_sources": [
+            "flower_walk.png"
+          ],
+          "form": "normal"
+        },
+        "tuxedo": {
+          "start": {
+            "x": 244.796875,
+            "y": 707.15625
+          },
+          "end": {
+            "x": 97.46127319335938,
+            "y": 673.6595458984375
+          },
+          "path_px": 748.51,
+          "x_range_px": 242.89,
+          "y_range_px": 74.92,
+          "max_stationary_samples": 4,
+          "walk_frames": 6,
+          "walk_sources": [
+            "tuxedo_evo_walk_normalized.png"
+          ],
+          "form": "evolved"
+        }
+      }
+    },
+    "garden": {
+      "samples": [
+        [
+          {
+            "id": "siamese",
+            "x": -38.308319091796875,
+            "y": 631.5439453125,
+            "width": 184.21038818359375,
+            "height": 108.208984375,
+            "left": 13.7967,
+            "bottom": 12.3377,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 35.15625,
+            "y": 697.578125,
+            "width": 180,
+            "height": 100.453125,
+            "left": 32.0921,
+            "bottom": 5.44766,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": -33.625,
+            "y": 674.3192138671875,
+            "width": 180,
+            "height": 100.502197265625,
+            "left": 14.4558,
+            "bottom": 8.20052,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 5.871251583099365,
+            "y": 652.3512573242188,
+            "width": 181.82000732421875,
+            "height": 103.75201416015625,
+            "left": 24.8161,
+            "bottom": 10.4736,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": -33.625,
+            "y": 673.9180908203125,
+            "width": 180,
+            "height": 101.304443359375,
+            "left": 14.4558,
+            "bottom": 8.20052,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -25.57464599609375,
+            "y": 606.0187377929688,
+            "width": 184.0242919921875,
+            "height": 107.8565673828125,
+            "left": 17.0372,
+            "bottom": 15.8469,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": -33.625,
+            "y": 673.4309692382812,
+            "width": 180,
+            "height": 102.2786865234375,
+            "left": 14.4558,
+            "bottom": 8.20052,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -32.90625,
+            "y": 595.7461547851562,
+            "width": 180,
+            "height": 100.61712646484375,
+            "left": 14.6405,
+            "bottom": 17.5024,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": -34.136444091796875,
+            "y": 665.3095703125,
+            "width": 184.21038818359375,
+            "height": 108.208984375,
+            "left": 14.8647,
+            "bottom": 8.3373,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -32.90625,
+            "y": 595.2682495117188,
+            "width": 180,
+            "height": 101.5728759765625,
+            "left": 14.6405,
+            "bottom": 17.5024,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 16.852035522460938,
+            "y": 635.2864990234375,
+            "width": 180.29592895507812,
+            "height": 100.984375,
+            "left": 27.4386,
+            "bottom": 12.5433,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -32.90625,
+            "y": 594.8534545898438,
+            "width": 180,
+            "height": 102.4024658203125,
+            "left": 14.6405,
+            "bottom": 17.5024,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 62.364288330078125,
+            "y": 599.4508666992188,
+            "width": 184.20892333984375,
+            "height": 108.20623779296875,
+            "left": 39.6084,
+            "bottom": 16.6142,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -25.770767211914062,
+            "y": 633.3189697265625,
+            "width": 183.94778442382812,
+            "height": 107.7119140625,
+            "left": 16.9765,
+            "bottom": 12.6156,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 79.890625,
+            "y": 592.0700073242188,
+            "width": 180,
+            "height": 100.6568603515625,
+            "left": 43.5634,
+            "bottom": 17.9371,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -13.171875,
+            "y": 685.202880859375,
+            "width": 180,
+            "height": 100.45361328125,
+            "left": 19.7024,
+            "bottom": 6.91304,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 62.61085891723633,
+            "y": 594.1015625,
+            "width": 181.55953979492188,
+            "height": 103.275146484375,
+            "left": 39.3333,
+            "bottom": 17.2183,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -13.171875,
+            "y": 684.9383544921875,
+            "width": 180,
+            "height": 100.982666015625,
+            "left": 19.7024,
+            "bottom": 6.91304,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 6.453498840332031,
+            "y": 611.0142211914062,
+            "width": 183.90548706054688,
+            "height": 107.632080078125,
+            "left": 25.2327,
+            "bottom": 14.822,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -13.171875,
+            "y": 684.4012451171875,
+            "width": 180,
+            "height": 102.056884765625,
+            "left": 19.7024,
+            "bottom": 6.91304,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": -45.1875,
+            "y": 638.156005859375,
+            "width": 180,
+            "height": 100.45361328125,
+            "left": 11.4932,
+            "bottom": 12.4871,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -10.372344970703125,
+            "y": 675.4054565429688,
+            "width": 184.05718994140625,
+            "height": 107.91876220703125,
+            "left": 20.9387,
+            "bottom": 7.16799,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": -45.1875,
+            "y": 637.9076538085938,
+            "width": 180,
+            "height": 100.9503173828125,
+            "left": 11.4932,
+            "bottom": 12.4871,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 39.36720275878906,
+            "y": 658.1478271484375,
+            "width": 181.01559448242188,
+            "height": 102.2845458984375,
+            "left": 33.3015,
+            "bottom": 9.71751,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": -29.953338623046875,
+            "y": 626.7530517578125,
+            "width": 181.56292724609375,
+            "height": 103.2813720703125,
+            "left": 15.5971,
+            "bottom": 13.3481,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 66.296875,
+            "y": 649.71435546875,
+            "width": 180,
+            "height": 100.5244140625,
+            "left": 40.0789,
+            "bottom": 11.1152,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 23.909820556640625,
+            "y": 598.1599731445312,
+            "width": 184.08660888671875,
+            "height": 107.97442626953125,
+            "left": 29.734,
+            "bottom": 16.314,
+            "pose": "walk",
+            "source": "siamese_evo_walk_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 66.296875,
+            "y": 649.2861938476562,
+            "width": 180,
+            "height": 101.3807373046875,
+            "left": 40.0789,
+            "bottom": 11.1152,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 54.890625,
+            "y": 592.68310546875,
+            "width": 180,
+            "height": 100.5244140625,
+            "left": 37.1547,
+            "bottom": 17.8709,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 66.296875,
+            "y": 648.8184204101562,
+            "width": 180,
+            "height": 102.3162841796875,
+            "left": 40.0789,
+            "bottom": 11.1152,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 54.890625,
+            "y": 592.2740478515625,
+            "width": 180,
+            "height": 101.342529296875,
+            "left": 37.1547,
+            "bottom": 17.8709,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 38.95591354370117,
+            "y": 642.5520629882812,
+            "width": 182.52566528320312,
+            "height": 105.0523681640625,
+            "left": 33.3905,
+            "bottom": 11.5967,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 54.890625,
+            "y": 591.7963256835938,
+            "width": 180,
+            "height": 102.2979736328125,
+            "left": 37.1547,
+            "bottom": 17.8709,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -13.84235668182373,
+            "y": 630.2454223632812,
+            "width": 183.80972290039062,
+            "height": 107.45135498046875,
+            "left": 20.0164,
+            "bottom": 12.5595,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 54.890625,
+            "y": 591.7562255859375,
+            "width": 180,
+            "height": 102.378173828125,
+            "left": 37.1547,
+            "bottom": 17.8709,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -56.71875,
+            "y": 630.5721435546875,
+            "width": 180,
+            "height": 100.465087890625,
+            "left": 8.53694,
+            "bottom": 13.386,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 66.12771606445312,
+            "y": 610.8814697265625,
+            "width": 180.58831787109375,
+            "height": 101.51116943359375,
+            "left": 40.1089,
+            "bottom": 15.4526,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -56.71875,
+            "y": 630.2623901367188,
+            "width": 180,
+            "height": 101.0845947265625,
+            "left": 8.53694,
+            "bottom": 13.386,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 87.328125,
+            "y": 650.1719360351562,
+            "width": 180,
+            "height": 100.4842529296875,
+            "left": 45.4727,
+            "bottom": 11.0619,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -56.71875,
+            "y": 629.734619140625,
+            "width": 180,
+            "height": 102.14013671875,
+            "left": 8.53694,
+            "bottom": 13.386,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 87.328125,
+            "y": 649.7994384765625,
+            "width": 180,
+            "height": 101.229248046875,
+            "left": 45.4727,
+            "bottom": 11.0619,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": -20.356124877929688,
+            "y": 656.0423583984375,
+            "width": 182.93099975585938,
+            "height": 105.80499267578125,
+            "left": 18.2355,
+            "bottom": 9.97795,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 87.328125,
+            "y": 649.2955932617188,
+            "width": 180,
+            "height": 102.2369384765625,
+            "left": 45.4727,
+            "bottom": 11.0619,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 16.34375,
+            "y": 686.1367797851562,
+            "width": 180,
+            "height": 100.4608154296875,
+            "left": 27.2696,
+            "bottom": 6.80338,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 53.063846588134766,
+            "y": 640.1284790039062,
+            "width": 183.434814453125,
+            "height": 106.74639892578125,
+            "left": 37.1238,
+            "bottom": 11.8367,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 16.34375,
+            "y": 685.8422241210938,
+            "width": 180,
+            "height": 101.0499267578125,
+            "left": 27.2696,
+            "bottom": 6.80338,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": -5.894306182861328,
+            "y": 626.10498046875,
+            "width": 182.63235473632812,
+            "height": 105.2501220703125,
+            "left": 21.905,
+            "bottom": 13.249,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 16.34375,
+            "y": 685.2970581054688,
+            "width": 180,
+            "height": 102.14019775390625,
+            "left": 27.2696,
+            "bottom": 6.80338,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": -33.578125,
+            "y": 625.8572998046875,
+            "width": 180,
+            "height": 100.551025390625,
+            "left": 14.4674,
+            "bottom": 13.9392,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 35.919281005859375,
+            "y": 659.1559448242188,
+            "width": 183.75518798828125,
+            "height": 107.34857177734375,
+            "left": 32.7714,
+            "bottom": 9.56478,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": -33.578125,
+            "y": 625.42333984375,
+            "width": 180,
+            "height": 101.4189453125,
+            "left": 14.4674,
+            "bottom": 13.9392,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 50.765625,
+            "y": 648.6583862304688,
+            "width": 180,
+            "height": 100.6363525390625,
+            "left": 36.0963,
+            "bottom": 11.2336,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": -12.732086181640625,
+            "y": 646.7230834960938,
+            "width": 183.43292236328125,
+            "height": 106.74285888671875,
+            "left": 20.2545,
+            "bottom": 11.0545,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 50.765625,
+            "y": 648.1712036132812,
+            "width": 180,
+            "height": 101.6107177734375,
+            "left": 36.0963,
+            "bottom": 11.2336,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 19.015625,
+            "y": 682.6406860351562,
+            "width": 180,
+            "height": 100.4842529296875,
+            "left": 27.9553,
+            "bottom": 7.21579,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 50.765625,
+            "y": 647.77001953125,
+            "width": 180,
+            "height": 102.4130859375,
+            "left": 36.0963,
+            "bottom": 11.2336,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 19.015625,
+            "y": 682.28662109375,
+            "width": 180,
+            "height": 101.1923828125,
+            "left": 27.9553,
+            "bottom": 7.21579,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 52.61216735839844,
+            "y": 637.4839477539062,
+            "width": 184.05691528320312,
+            "height": 107.91827392578125,
+            "left": 37.088,
+            "bottom": 11.6613,
+            "pose": "walk",
+            "source": "star.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 20.816680908203125,
+            "y": 674.6689453125,
+            "width": 184.21038818359375,
+            "height": 108.208984375,
+            "left": 28.9555,
+            "bottom": 7.2288,
+            "pose": "walk",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 93.67083740234375,
+            "y": 603.5933227539062,
+            "width": 181.6895751953125,
+            "height": 103.5130615234375,
+            "left": 47.3137,
+            "bottom": 16.0714,
+            "pose": "walk",
+            "source": "star_walk.png"
+          }
+        ],
+        [
+          {
+            "id": "siamese",
+            "x": 79.78125,
+            "y": 680.9375,
+            "width": 180,
+            "height": 100.453125,
+            "left": 43.5368,
+            "bottom": 7.41843,
+            "pose": "idle",
+            "source": "siamese_evo_normalized.png"
+          },
+          {
+            "id": "star",
+            "x": 104.984375,
+            "y": 598.0489501953125,
+            "width": 180,
+            "height": 100.636474609375,
+            "left": 49.9991,
+            "bottom": 17.2296,
+            "pose": "idle",
+            "source": "star.png"
+          }
+        ]
+      ],
+      "metrics": {
+        "siamese": {
+          "start": {
+            "x": -38.308319091796875,
+            "y": 631.5439453125
+          },
+          "end": {
+            "x": 79.78125,
+            "y": 680.9375
+          },
+          "path_px": 772.17,
+          "x_range_px": 132.52,
+          "y_range_px": 90.88,
+          "max_stationary_samples": 4,
+          "walk_frames": 3,
+          "walk_sources": [
+            "siamese_evo_walk_normalized.png"
+          ],
+          "form": "evolved"
+        },
+        "star": {
+          "start": {
+            "x": 35.15625,
+            "y": 697.578125
+          },
+          "end": {
+            "x": 104.984375,
+            "y": 598.0489501953125
+          },
+          "path_px": 655.07,
+          "x_range_px": 161.7,
+          "y_range_px": 102.72,
+          "max_stationary_samples": 3,
+          "walk_frames": 6,
+          "walk_sources": [
+            "star_walk.png"
+          ],
+          "form": "normal"
+        }
+      }
+    },
+    "console_errors": [],
+    "http_errors": []
+  },
+  "console_errors": []
+}
