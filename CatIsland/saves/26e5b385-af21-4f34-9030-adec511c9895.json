@@ -1,0 +1,55 @@
+{
+  "coins": 100,
+  "growth": 0,
+  "level": 1,
+  "inventory": {
+    "fish": 2,
+    "yarn": 1,
+    "flower": 0,
+    "can": 1,
+    "shell": 0
+  },
+  "collection": [],
+  "active_cats": [],
+  "friendship_points": 0,
+  "travel": null,
+  "postcards": [],
+  "last_seen": "2026-12-16T16:45:26.499219+00:00",
+  "initial_choice_confirmed": false,
+  "minigame_daily": {
+    "date": "2026-12-17",
+    "rps_count": 0,
+    "box_count": 0
+  },
+  "selected_care_cat": null,
+  "cat_profiles": {
+    "orange": {
+      "growth": 0,
+      "level": 1,
+      "intimacy": 0
+    }
+  },
+  "scene_assignments": {},
+  "daily_interactions": {
+    "date": "2026-12-17",
+    "cats": {},
+    "minigame_count": 0
+  },
+  "garden_walk": {
+    "date": "2026-12-17",
+    "cats": {}
+  },
+  "daily_tasks": {
+    "date": "2026-12-17",
+    "progress": {},
+    "claimed": {}
+  },
+  "schema_version": 4,
+  "checkin_week": {
+    "week_start": "2026-12-14",
+    "dates": [],
+    "weekly_reward_claimed": false,
+    "weekly_reward": null
+  },
+  "last_travel_result": null
+}

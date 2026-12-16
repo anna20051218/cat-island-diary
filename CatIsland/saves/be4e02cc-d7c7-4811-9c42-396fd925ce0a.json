@@ -48,14 +48,14 @@
       "new_cat": true
     }
   ],
-  "last_seen": "2026-12-11T16:36:43.054278+00:00",
+  "last_seen": "2026-12-16T16:48:47.363318+00:00",
   "initial_choice_confirmed": true,
   "minigame_daily": {
-    "date": "2026-12-12",
+    "date": "2026-12-17",
     "rps_count": 0,
     "box_count": 0
   },
-  "selected_care_cat": "star",
+  "selected_care_cat": "gray",
   "cat_profiles": {
     "orange": {
       "growth": 25,
@@ -85,7 +85,7 @@
     "star": "living_room"
   },
   "daily_interactions": {
-    "date": "2026-12-12",
+    "date": "2026-12-17",
     "cats": {
       "orange": {
         "pet": {
@@ -107,12 +107,12 @@
           "cooldown_until": null
         },
         "wand": {
-          "count": 1,
-          "cooldown_until": "2026-12-11T16:10:28.367400+00:00"
+          "count": 0,
+          "cooldown_until": null
         },
         "combo": {
-          "count": 1,
-          "last_valid_at": "2026-12-11T16:10:23.367404+00:00"
+          "count": 0,
+          "last_valid_at": null
         }
       },
       "star": {
@@ -133,25 +133,18 @@
     "minigame_count": 0
   },
   "garden_walk": {
-    "date": "2026-12-12",
+    "date": "2026-12-17",
     "cats": {}
   },
   "daily_tasks": {
-    "date": "2026-12-12",
-    "progress": {
-      "wand": 1,
-      "feed": 1
-    },
-    "claimed": {
-      "feed": true
-    }
+    "date": "2026-12-17",
+    "progress": {},
+    "claimed": {}
   },
   "schema_version": 4,
   "checkin_week": {
-    "week_start": "2026-12-07",
-    "dates": [
-      "2026-12-12"
-    ],
+    "week_start": "2026-12-14",
+    "dates": [],
     "weekly_reward_claimed": false,
     "weekly_reward": null
   },

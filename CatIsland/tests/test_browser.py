@@ -28,6 +28,7 @@ class BrowserTests(unittest.TestCase):
         cls.production_hash = hashlib.sha256((ROOT / 'save_data.json').read_bytes()).hexdigest()
         cls.temp = tempfile.TemporaryDirectory()
         cls.path = Path(cls.temp.name) / 'browser-save.json'
+        cls.player_id = 'browser-test'
         game.app.config.update(TESTING=True, SAVE_FILE=cls.path)
         cls.clock = datetime(2026, 11, 23, 4, tzinfo=timezone.utc)
         cls.clock_patch = patch.object(game, 'now_utc', side_effect=lambda: cls.clock)
@@ -53,6 +54,7 @@ class BrowserTests(unittest.TestCase):
 
     def setUp(self):
         type(self).clock = datetime(2026, 11, 23, 4, tzinfo=timezone.utc)
+        self.path = type(self).path.parent / 'saves' / f'{type(self).player_id}.json'
         self.data = game.default_save()
         self.data.update(coins=200, collection=['orange', 'gray', 'tuxedo'],
                          active_cats=['orange', 'gray', 'tuxedo'], friendship_points=5)
@@ -76,6 +78,9 @@ class BrowserTests(unittest.TestCase):
         if self._testMethodName == 'test_mobile_dragging_interaction_buttons_onto_cats':
             context_options['viewport'] = {'width': 375, 'height': 844}
         self.context = self.browser.new_context(**context_options)
+        self.context.add_init_script(
+            "if (location.origin !== 'null') localStorage.setItem('cat_island_player_id', 'browser-test');"
+        )
         # 原專案使用 Google Fonts；本機驗收以系統字型完成，避免外部網路干擾。
         self.context.route('https://fonts.googleapis.com/**', lambda route: route.fulfill(status=200, content_type='text/css', body=''))
         self.errors = []
@@ -145,7 +150,10 @@ class BrowserTests(unittest.TestCase):
     def test_seventh_day_displays_actual_weekly_reward(self):
         for offset in range(6):
             type(self).clock = datetime(2026, 11, 23 + offset, 4, tzinfo=timezone.utc)
-            response = self.context.request.post(self.url + '/api/checkin', data={})
+            response = self.context.request.post(
+                self.url + '/api/checkin', data={},
+                headers={'X-Player-Id': type(self).player_id},
+            )
             self.assertEqual(response.status, 200)
         type(self).clock += timedelta(days=1)
         self.refresh()
@@ -260,10 +268,10 @@ class BrowserTests(unittest.TestCase):
         with patch.object(game.random, 'choice', return_value=destination):
             self.page.locator('#travel-button').click()
             self.page.wait_for_function('currentState.travel !== null')
-        type(self).clock += timedelta(seconds=game.TRAVEL_SECONDS)
         with patch.object(game.random, 'random', return_value=.25):
+            type(self).clock += timedelta(seconds=game.TRAVEL_SECONDS)
             self.refresh()
-        self.page.wait_for_function('currentState.travel === null')
+            self.page.wait_for_function('currentState.travel === null')
         expect(self.page.locator('#latest-travel-result .travel-rewards')).to_contain_text('貝殼 ×1')
         self.assertEqual(self.read()['inventory']['shell'], self.data['inventory']['shell'] + 1)
         self.page.locator('[data-panel="backpack"]').click()
@@ -568,6 +576,12 @@ class BrowserTests(unittest.TestCase):
         expect(self.page.locator('#panel-minigame')).to_be_visible()
 
     def test_mobile_navigation_popups_and_cat_bounds(self):
+        self.data['collection'] = ['orange']
+        self.data['active_cats'] = ['orange']
+        self.data['scene_assignments'] = {'orange': 'living_room'}
+        self.data['cat_profiles'] = {'orange': {'growth': 0, 'level': 1}}
+        self.write(self.data)
+        self.refresh()
         if self.page.locator('#initial-modal').is_visible():
             self.page.locator('[data-initial-cat="orange"]').click()
             expect(self.page.locator('#initial-modal')).to_be_hidden()
@@ -672,7 +686,7 @@ class BrowserTests(unittest.TestCase):
             self.page.locator('[data-initial-cat="orange"]').tap()
             expect(self.page.locator('#initial-modal')).to_be_hidden()
 
-        expect(self.page.locator('#music-toggle')).to_have_text('聲音')
+        expect(self.page.locator('#music-toggle')).to_have_text('音樂')
         expect(self.page.locator('#sound-toggle')).to_have_text('音效')
 
         for width in (375, 390):
@@ -698,12 +712,12 @@ class BrowserTests(unittest.TestCase):
             sound = self.page.locator('#sound-toggle')
             self.assertEqual(music.bounding_box()['height'], 28)
             self.assertEqual(sound.bounding_box()['height'], 28)
-            expect(music).to_have_text('聲音')
+            expect(music).to_have_text('音樂')
             expect(sound).to_have_text('音效')
             enabled_background = music.evaluate('(el) => getComputedStyle(el).backgroundColor')
             music.tap()
             expect(music).to_have_attribute('aria-pressed', 'false')
-            expect(music).to_have_text('聲音')
+            expect(music).to_have_text('音樂')
             disabled_background = music.evaluate('(el) => getComputedStyle(el).backgroundColor')
             self.assertNotEqual(enabled_background, disabled_background)
             music.tap()
@@ -835,6 +849,8 @@ class BrowserTests(unittest.TestCase):
             '(els) => els.map(el => el.dataset.catId)'))
         self.page.locator('.cat-actor[data-cat-id="gray"]').dispatch_event('click')
         expect(self.page.locator('#toast')).to_contain_text('逗貓棒成功')
+        self.page.wait_for_function(
+            "currentState.daily_interactions.cats.gray.wand.count === 1")
         self.assertEqual(self.read()['daily_interactions']['cats']['gray']['wand']['count'], 1)
 
     def test_collection_story_unlock_and_reading_modal(self):
@@ -1289,6 +1305,9 @@ class BrowserTests(unittest.TestCase):
             viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True,
             record_video_dir=str(mobile_dir),
         )
+        mobile.add_init_script(
+            "if (location.origin !== 'null') localStorage.setItem('cat_island_player_id', 'browser-test');"
+        )
         try:
             mobile.route('https://fonts.googleapis.com/**',
                          lambda route: route.fulfill(status=200, content_type='text/css', body=''))
@@ -1449,6 +1468,9 @@ class BrowserTests(unittest.TestCase):
     def test_mobile_touch_interaction_does_not_show_mouse_overlay(self):
         mobile = self.browser.new_context(
             viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True
+        )
+        mobile.add_init_script(
+            "if (location.origin !== 'null') localStorage.setItem('cat_island_player_id', 'browser-test');"
         )
         try:
             page = mobile.new_page()

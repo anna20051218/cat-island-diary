@@ -202,7 +202,7 @@ function setupScene(state) {
 function setupAudioControls() {
   const music = $('music-toggle');
   const sound = $('sound-toggle');
-  music.textContent = '聲音';
+  music.textContent = '音樂';
   sound.textContent = '音效';
   music.setAttribute('aria-label', `背景音樂${musicEnabled ? '開啟' : '關閉'}`);
   sound.setAttribute('aria-label', `音效${soundEnabled ? '開啟' : '關閉'}`);
