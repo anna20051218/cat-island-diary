@@ -52,3 +52,27 @@ CatIsland/
 │   ├── game.css            # 遊戲介面排版與視覺樣式（含 RWD 適配）
 │   └── assets/             # 貓咪角色、場景背景與道具插畫素材
 └── tests/                  # 存檔隔離與遊戲邏輯單元測試
+```
+
+---
+
+## 🚀 本機安裝與執行方式
+
+1. **下載並進入專案資料夾**
+   ```bash
+   git clone https://github.com/anna20051218/<你的專案名稱>.git
+   cd CatIsland
+   ```
+
+2. **安裝相依套件**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **啟動 Flask 伺服器**
+   ```bash
+   python app.py
+   ```
+
+4. **開啟瀏覽器遊玩**
+   打開瀏覽器前往 `[http://127.0.0.1:5000](http://127.0.0.1:5000)` 即可進入《貓島日誌》。
