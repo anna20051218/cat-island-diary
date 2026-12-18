@@ -60,7 +60,7 @@ CatIsland/
 
 1. **下載並進入專案資料夾**
    ```bash
-   git clone https://github.com/anna20051218/<你的專案名稱>.git
+   git clone https://github.com/anna20051218/cat-island-diary.git
    cd CatIsland
    ```
 
