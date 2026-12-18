@@ -39,21 +39,20 @@
 * **前端技術**：HTML5 / CSS3 / Vanilla JavaScript（SPA 單頁動態渲染與響應式介面）
 * **資料儲存**：JSON 檔案原子寫入機制，依請求標頭 `X-Player-Id` 自動分流至 `saves/{player_id}.json`
 
-```text
 CatIsland/
 ├── app.py                  # Flask 主程式、遊戲邏輯與 API 端點
 ├── game_catalog.py         # 貓咪圖鑑、進化素材、道具與小故事設定檔
 ├── save_storage.py         # 玩家獨立存檔讀寫與檔案鎖定模組
 ├── requirements.txt        # 雲端部署相依套件清單（Flask, gunicorn）
+├── requirements-dev.txt    # 開發與測試環境相依套件清單
 ├── templates/
 │   └── index.html          # 遊戲主畫面與各功能面板結構
 ├── static/
 │   ├── app.js              # 前端狀態管理、動畫特效與 API 請求封裝
 │   ├── game.css            # 遊戲介面排版與視覺樣式（含 RWD 適配）
+│   ├── style.css           # 基礎樣式設定
 │   └── assets/             # 貓咪角色、場景背景與道具插畫素材
 └── tests/                  # 存檔隔離與遊戲邏輯單元測試
-```
-
 ---
 
 ## 🚀 本機安裝與執行方式
